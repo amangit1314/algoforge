@@ -11,6 +11,12 @@ A Java practice workspace by Aman Soni. Choose a problem, write your own attempt
 
 Run previews an example. Submit an edited draft to unlock the current reference, even on a compiler error. This is a study aid. Source files remain public. Code runs in a disposable WebAssembly worker with time and output limits. Use a modern browser and run only code you trust. Some JDK APIs and interactive input are unavailable.
 
+## Preview status
+
+[Release notes](https://github.com/amangit1314/algoforge/releases/tag/v3.0.0-alpha.1) · [Content review #11](https://github.com/amangit1314/algoforge/issues/11) · [Profiles and sheets #12](https://github.com/amangit1314/algoforge/issues/12)
+
+All 712 Java files compile together on Java 17. The seven checked exercises include 27 test cases. For the remaining 441 self-review entries, please report broken links and incorrect solutions with the problem number and a reproducible input.
+
 ## Develop
 
 Use Node 22, npm and JDK 17. Run these commands from the repository root.
