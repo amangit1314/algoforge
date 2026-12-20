@@ -8,6 +8,6 @@ async function resolve(params){
 }
 export async function generateMetadata({params}){
   const {id,slug}=await resolve(params)
-  return {title:drills[id].title+' in Java · AlgoForge',description:drills[id].task,alternates:{canonical:'https://amangit1314.github.io/algoforge/problems/'+slug+'/'}}
+  return {title:drills[id].title+' in Java · Kramloom',description:drills[id].task,alternates:{canonical:'https://amangit1314.github.io'+process.env.NEXT_PUBLIC_APP_PATH+'/problems/'+slug+'/'}}
 }
 export default async function Page({params}){return <Workspace initial={(await resolve(params)).id}/>}

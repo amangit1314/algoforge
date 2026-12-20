@@ -1,6 +1,6 @@
 ---
 name: Correct a problem or reference
-about: Correct a problem or reference in AlgoForge
+about: Correct a problem or reference in Kramloom
 labels: documentation
 ---
 

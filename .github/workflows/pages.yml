@@ -1,4 +1,4 @@
-name: Verify and publish AlgoForge
+name: Verify and publish Kramloom
 on:
   push:
     branches: [master]

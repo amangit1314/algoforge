@@ -1,5 +1,5 @@
 {
-  "name": "algoforge",
+  "name": "kramloom",
   "private": true,
   "scripts": {
     "dev": "node scripts/runtime.mjs && next dev",

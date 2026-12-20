@@ -1,6 +1,6 @@
 ---
 name: Report a practice bug
-about: Report a practice bug in AlgoForge
+about: Report a practice bug in Kramloom
 labels: bug
 ---
 

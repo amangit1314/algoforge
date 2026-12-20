@@ -1,6 +1,6 @@
-# AlgoForge
+# Kramloom
 
-[Open the practice studio](https://amangit1314.github.io/algoforge/) · [First exercise](https://amangit1314.github.io/algoforge/problems/reverse-an-array/) · [Report a problem](https://github.com/amangit1314/algoforge/issues)
+[Open the practice studio](https://amangit1314.github.io/kramloom/) · [First exercise](https://amangit1314.github.io/kramloom/problems/reverse-an-array/) · [Report a problem](https://github.com/amangit1314/kramloom/issues)
 
 A Java practice workspace by Aman Soni. Choose a problem, write your own attempt, then compare approaches.
 
@@ -13,7 +13,7 @@ Run previews an example. Submit an edited draft to unlock the current reference,
 
 ## Preview status
 
-[Release notes](https://github.com/amangit1314/algoforge/releases/tag/v3.0.0-alpha.1) · [Content review #11](https://github.com/amangit1314/algoforge/issues/11) · [Profiles and sheets #12](https://github.com/amangit1314/algoforge/issues/12)
+[Release notes](https://github.com/amangit1314/kramloom/releases/tag/v3.0.0-alpha.1) · [Content review #11](https://github.com/amangit1314/kramloom/issues/11) · [Profiles and sheets #12](https://github.com/amangit1314/kramloom/issues/12)
 
 All 712 Java files compile together on Java 17. The seven checked exercises include 27 test cases. For the remaining 441 self-review entries, please report broken links and incorrect solutions with the problem number and a reproducible input.
 
@@ -28,10 +28,10 @@ find src/main/java -name '*.java' -print0 | xargs -0 javac --release 17 -encodin
 npm run dev
 ~~~
 
-Open [localhost](http://localhost:3000/algoforge/). Run `npm run build` to generate `site-export/`. GitHub Actions verifies the collection and deploys that folder from master.
+Open [localhost](http://localhost:3000/kramloom/). Run `npm run build` to generate `site-export/`. GitHub Actions verifies the collection and deploys that folder from master.
 
 ## Contribute
 
 Keep problem IDs stable. Edit the sheet in `content/babbar.json`, Java references in `src/main/java/` and checked exercises in `src/app/drills.js`. The importer in `scripts/catalog.py` uses filename heuristics. Review its diff before replacing curated mappings. Include a failing example, boundary cases, expected output and complexity when submitting a correction.
 
-The app uses the theme configuration from [Aman Starter Kit](docs/starter-license.md). The [TeaVM Java compiler](https://github.com/konsoletyper/teavm-javac) is packaged by @browserrun/java with [runtime notices](https://amangit1314.github.io/algoforge/runtime/NOTICE.md). LICENSE.txt applies to the retired HTML5 UP template only.
+The app uses the theme configuration from [Aman Starter Kit](docs/starter-license.md). The [TeaVM Java compiler](https://github.com/konsoletyper/teavm-javac) is packaged by @browserrun/java with [runtime notices](https://amangit1314.github.io/kramloom/runtime/NOTICE.md). LICENSE.txt applies to the retired HTML5 UP template only.

@@ -8,7 +8,7 @@ import {drills,program} from '../src/app/drills.js'
 
 for(const drill of Object.values(drills)){
   test(drill.title, t=>{
-    const dir=mkdtempSync(join(tmpdir(),'algoforge-'))
+    const dir=mkdtempSync(join(tmpdir(),'kramloom-'))
     t.after(()=>rmSync(dir,{recursive:true,force:true}))
     const file=join(dir,'Main.java')
     writeFileSync(file,program(drill,drill.answer,true))

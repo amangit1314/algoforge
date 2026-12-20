@@ -1,6 +1,6 @@
 ---
 name: Suggest a learning feature
-about: Suggest a learning feature in AlgoForge
+about: Suggest a learning feature in Kramloom
 labels: enhancement
 ---
 

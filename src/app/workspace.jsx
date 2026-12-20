@@ -4,9 +4,9 @@ import sheet from '../../content/babbar.json'
 import {drills,program} from './drills'
 import {day,streak,changed} from './progress.mjs'
 
-const base='/algoforge/'
+const base=process.env.NEXT_PUBLIC_APP_PATH+'/'
 const topics=[...new Set(sheet.map(q=>q.topic))]
-const key='algoforge.study.v1'
+const key='kramloom.study.v1'
 const blank={days:[],items:{}}
 const scratch='public class Main {\n    public static void main(String[] args) {\n        // Add your own tests here\n    }\n}'
 const title=q=>drills[q.id]?.title||q.title
@@ -35,7 +35,7 @@ export default function Workspace({initial}){
     (filter==='All topics'||filter===x.topic)&& (title(x)+' '+x.topic+' '+x.id).toLowerCase().includes(search.toLowerCase()))
   useEffect(()=>{
     try{
-      const saved=JSON.parse(localStorage.getItem(key))
+      const saved=JSON.parse(localStorage.getItem(key) ?? localStorage.getItem('algoforge.study.v1'))
       if(saved?.items && Array.isArray(saved.days))set(saved)
       const n=Number(new URLSearchParams(location.search).get('q'))
       if(sheet[n-1])select(n)
@@ -54,7 +54,7 @@ export default function Workspace({initial}){
     if(busy)return
     select(x.id);view('Problem');show('');open(false)
     history.replaceState(null,'',href(x))
-    document.title=title(x)+' · AlgoForge'
+    document.title=title(x)+' · Kramloom'
   }
   function run(submit){
     if(busy||!ready||submit&&!canSubmit)return
@@ -80,7 +80,7 @@ export default function Workspace({initial}){
     }catch{finish('Could not start the Java worker.')}
   }
   return <>
-    <header><a className="brand" href={base}><svg viewBox="0 0 40 40" width="36" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#135c48"/><path d="M7 29 18 10h6L13 29zm11 0 8-14 7 14h-6l-1-4-2 4z" fill="#dbff97"/></svg>AlgoForge</a>
+    <header><a className="brand" href={base}><svg viewBox="0 0 40 40" width="36" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#135c48"/><path d="M9 9h5v22H9zm7 11L25 9h7L22 20l10 11h-7z" fill="#dbff97"/></svg>Kramloom</a>
     <span className="tag">PRACTICE STUDIO</span><button className="profile" onClick={()=>dialog.current.showModal()}><b>ϟ</b> {streak(store.days)} day streak <strong>Profile</strong></button></header>
     {warning&&<p role="alert">{warning}</p>}
     <main>
@@ -107,7 +107,7 @@ export default function Workspace({initial}){
         <div className="guide">{entry.attempts?'Solution unlocked · '+entry.attempts+' submitted':'Try it first. Submit your own code once to unlock the solution. A failed attempt counts. Run alone won’t unlock it.'}</div>
         {!d&&entry.attempts>0&&<button disabled={busy} onClick={()=>save({done:!entry.done})}>{entry.done?'Reopen exercise':'Mark solved after review'}</button>}
       </>:tab==='Notes'?<textarea aria-label="Notes" disabled={!ready||busy} value={entry.notes||''} onChange={e=>save({notes:e.target.value})} placeholder="What pattern did you spot?"/>:
-      !entry.attempts?<p>Submit a changed draft first. Even a compile error unlocks the solution.</p>:d?<><p>{d.hint}</p><pre>{d.answer}</pre><p>{d.cost}</p></>:theory[id]?<p>{theory[id]}</p>:q.file?<p><a href={'https://github.com/amangit1314/algoforge/blob/master/src/main/java/'+q.file} target="_blank" rel="noreferrer">View candidate Java reference ↗</a><br/>Legacy mapping, awaiting review.</p>:<p>Reference pending review. See the original exercise.</p>}
+      !entry.attempts?<p>Submit a changed draft first. Even a compile error unlocks the solution.</p>:d?<><p>{d.hint}</p><pre>{d.answer}</pre><p>{d.cost}</p></>:theory[id]?<p>{theory[id]}</p>:q.file?<p><a href={'https://github.com/amangit1314'+base+'blob/master/src/main/java/'+q.file} target="_blank" rel="noreferrer">View candidate Java reference ↗</a><br/>Legacy mapping, awaiting review.</p>:<p>Reference pending review. See the original exercise.</p>}
     </section>
     <article>
       <div className="between"><b>Java</b><span>{d?'Solution method':'Main.java'} · Local</span></div>
