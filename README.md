@@ -1,65 +1,31 @@
-# Java Placement Preparation DSA CRACKER SHEET 💻🦸‍♂️🐱‍👤[450/450]
+# AlgoForge
 
-☄ This is a full fled-ged repository for learning Java Language & DSA for Placement Preparation.
+[Open the practice studio](https://amangit1314.github.io/algoforge/) · [First exercise](https://amangit1314.github.io/algoforge/problems/reverse-an-array/) · [Report a problem](https://github.com/amangit1314/algoforge/issues)
 
-## Overview 👀
+A Java practice workspace by Aman Soni. Choose a problem, write your own attempt, then compare approaches.
 
-💪 Solution's to **_450 Questions of (Data Structure & Algorithms Cracker Sheet)_** By **LOVE BABBAR** Bhaiya.
+- **Sheet** includes 448 indexed entries across 15 topics from the [Love Babbar sheet index maintained by AsishRaju](https://github.com/AsishRaju/450-DSA/blob/master/450DSA.json). The familiar “450” is the sheet name.
+- **Checked** has seven exercises with starter methods, examples, hints and executable output checks. Sample checks cannot prove correctness or complexity.
+- **Self-review** offers an editable Main class, local console, external prompts and candidate references from the original Java collection. Reference mappings and algorithms still need review.
+- **Review** collects bookmarked questions. Drafts, notes, completion and daily submission streaks are local to this browser. Clearing site data removes them.
 
-👊 Practice beginner problems also included.
+Run previews an example. Submit an edited draft to unlock the current reference, even on a compiler error. This is a study aid. Source files remain public. Code runs in a disposable WebAssembly worker with time and output limits. Use a modern browser and run only code you trust. Some JDK APIs and interactive input are unavailable.
 
-🎁 Along with 450 questions, OOPS.
+## Develop
 
-## 📷 Cover Image
+Use Node 22, npm and JDK 17. Run these commands from the repository root.
 
-![cover](https://user-images.githubusercontent.com/65482419/230406982-62400f34-acc0-46e6-b67b-9c3f3c06819b.png)
+~~~sh
+npm ci
+npm test
+find src/main/java -name '*.java' -print0 | xargs -0 javac --release 17 -encoding UTF-8 -d build
+npm run dev
+~~~
 
-**Image Design Credits - [450dsa.com](https://450dsa.com/)**
+Open [localhost](http://localhost:3000/algoforge/). Run `npm run build` to generate `site-export/`. GitHub Actions verifies the collection and deploys that folder from master.
 
-## Additional Content -
+## Contribute
 
-- [x] Pattern Questions
-- [x] SEARCHING Algorithms
-- [x] Recursion Problems
-- [x] OOPS (Object Oriented Programming)
+Keep problem IDs stable. Edit the sheet in `content/babbar.json`, Java references in `src/main/java/` and checked exercises in `src/app/drills.js`. The importer in `scripts/catalog.py` uses filename heuristics. Review its diff before replacing curated mappings. Include a failing example, boundary cases, expected output and complexity when submitting a correction.
 
-## Topics
-
-- [x] Arrays - (36 / 36)
-- [x] Matrix - (10 / 10)
-- [x] String - (43 / 43)
-- [x] Searching and Sorting - (36 / 36)
-- [x] LinkedList - (36 / 36)
-- [x] Binary Trees - (35 / 35)
-- [x] Binary Search Trees - (22 / 22)
-- [x] Greedy - (35 / 35)
-- [x] Backtracking - (19 / 19)
-- [x] Stacks & Queues - (38 / 38)
-- [x] Heap - (18 / 18)
-- [x] Graph - (44 / 44)
-- [x] Trie - (6 / 6)
-- [x] Dynamic Programming - (60 / 60)
-- [x] Bit Manipulation - (10 / 10)
-  
-## Grand Total - [436 / 450]
-
-## Website Status
-
-- Just Started
-- Currently focusing on uploading solutions to all problems 👱‍♂️.
-
-## Dependencies 🗃 Planed to use
-
-- [Next.js] - **Frontend React Framework**
-- [Tailwind] - **CSS Framework**
-- [React-Reveal] - **React Based Animations**
-- [React-Table-2] - **Suite of table hooks**
-- [LocalBase] - **Firebase style DB for offline storage**
-
-## Planned Stuff 🛠
-
-- Dark Mode
-- Add `mark for review\fav` feature
-- Leader Board
-- Better Responsive CSS
-- Better State Management
+The app uses the theme configuration from [Aman Starter Kit](docs/starter-license.md). The [TeaVM Java compiler](https://github.com/konsoletyper/teavm-javac) is packaged by @browserrun/java with [runtime notices](https://amangit1314.github.io/algoforge/runtime/NOTICE.md). LICENSE.txt applies to the retired HTML5 UP template only.

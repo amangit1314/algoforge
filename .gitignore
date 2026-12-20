@@ -1,27 +1,22 @@
-$ ls
-algorithm.class algorithm.java program.class program.java
-$ git status
-On branch master
-
-Initial commit
-
-Untracked files:
-(use "git add ..." to include in what will be committed)
-
-algorithm.class
-algorithm.java
-program.class
-program.java
-
-<--------------------------------------- hided or excluded directories --------------------------------->
-.class/
-.out/
-.vscode
-.cph
+*.class
+*.iml
 .idea/
+out/
+build/
+.DS_Store
+.vscode/
+.cph/
+__pycache__/
 
-/.idea
-/.github
-
-
-
+node_modules/
+.next/
+public/runtime/
+site-export/
+.env*
+# Retired local HTML5 UP template
+/assets/
+/images/
+/index.html
+/generic.html
+/elements.html
+/style.css

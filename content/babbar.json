@@ -1,0 +1,3138 @@
+[
+  {
+    "id": 1,
+    "title": "Reverse the array",
+    "topic": "Array",
+    "url": "https://www.geeksforgeeks.org/write-a-program-to-reverse-an-array-or-string/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_1.java"
+  },
+  {
+    "id": 2,
+    "title": "Find the maximum and minimum element in an array",
+    "topic": "Array",
+    "url": "https://www.geeksforgeeks.org/maximum-and-minimum-in-an-array/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_2.java"
+  },
+  {
+    "id": 3,
+    "title": "Find the \"Kth\" max and min element of an array",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/kth-smallest-element/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_3.java"
+  },
+  {
+    "id": 4,
+    "title": "Given an array which consists of only 0, 1 and 2. Sort the array without using any sorting algo",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_4.java"
+  },
+  {
+    "id": 5,
+    "title": "Move all the negative elements to one side of the array",
+    "topic": "Array",
+    "url": "https://www.geeksforgeeks.org/move-negative-numbers-beginning-positive-end-constant-extra-space/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_5.java"
+  },
+  {
+    "id": 6,
+    "title": "Find the Union and Intersection of the two sorted arrays.",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/union-of-two-arrays/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_6.java"
+  },
+  {
+    "id": 7,
+    "title": "Write a program to cyclically rotate an array by one.",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_7.java"
+  },
+  {
+    "id": 8,
+    "title": "find Largest sum contiguous Subarray [V. IMP]",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/kadanes-algorithm/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_8.java"
+  },
+  {
+    "id": 9,
+    "title": "Minimise the maximum difference between heights [V.IMP]",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/minimize-the-heights3351/1",
+    "file": "arrays/babbarArrayProblems/Array_Problem_9.java"
+  },
+  {
+    "id": 10,
+    "title": "Minimum no. of Jumps to reach end of an array",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-number-of-jumps/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_10.java"
+  },
+  {
+    "id": 11,
+    "title": "find duplicate in an array of N+1 Integers",
+    "topic": "Array",
+    "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_11.java"
+  },
+  {
+    "id": 12,
+    "title": "Merge 2 sorted arrays without using Extra space.",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/merge-two-sorted-arrays5135/1",
+    "file": "arrays/babbarArrayProblems/Array_Problem_12.java"
+  },
+  {
+    "id": 13,
+    "title": "Kadane's Algo [V.V.V.V.V IMP]",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/kadanes-algorithm/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_13.java"
+  },
+  {
+    "id": 14,
+    "title": "Merge Intervals",
+    "topic": "Array",
+    "url": "https://leetcode.com/problems/merge-intervals/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_14.java"
+  },
+  {
+    "id": 15,
+    "title": "Next Permutation",
+    "topic": "Array",
+    "url": "https://leetcode.com/problems/next-permutation/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_15.java"
+  },
+  {
+    "id": 16,
+    "title": "Count Inversion",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/inversion-of-array/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_16.java"
+  },
+  {
+    "id": 17,
+    "title": "Best time to buy and Sell stock",
+    "topic": "Array",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_17.java"
+  },
+  {
+    "id": 18,
+    "title": "find all pairs on integer array whose sum is equal to given number",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/count-pairs-with-given-sum5022/1",
+    "file": "arrays/babbarArrayProblems/Array_Problem_18.java"
+  },
+  {
+    "id": 19,
+    "title": "find common elements In 3 sorted arrays",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/common-elements1132/1",
+    "file": "arrays/babbarArrayProblems/Array_Problem_19.java"
+  },
+  {
+    "id": 20,
+    "title": "Rearrange the array in alternating positive and negative items with O(1) extra space",
+    "topic": "Array",
+    "url": "https://www.geeksforgeeks.org/rearrange-array-alternating-positive-negative-items-o1-extra-space/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_20.java"
+  },
+  {
+    "id": 21,
+    "title": "Find if there is any subarray with sum equal to 0",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/subarray-with-0-sum/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_21.java"
+  },
+  {
+    "id": 22,
+    "title": "Find factorial of a large number",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/factorials-of-large-numbers/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_22.java"
+  },
+  {
+    "id": 23,
+    "title": "find maximum product subarray",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/maximum-product-subarray3604/1",
+    "file": "arrays/babbarArrayProblems/Array_Problem_23.java"
+  },
+  {
+    "id": 24,
+    "title": "Find longest coinsecutive subsequence",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-consecutive-subsequence/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_24.java"
+  },
+  {
+    "id": 25,
+    "title": "Given an array of size n and a number k, fin all elements that appear more than \" n/k \" times.",
+    "topic": "Array",
+    "url": "https://www.geeksforgeeks.org/given-an-array-of-of-size-n-finds-all-the-elements-that-appear-more-than-nk-times/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_25.java"
+  },
+  {
+    "id": 26,
+    "title": "Maximum profit by buying and selling a share atmost twice",
+    "topic": "Array",
+    "url": "https://www.geeksforgeeks.org/maximum-profit-by-buying-and-selling-a-share-at-most-twice/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_26.java"
+  },
+  {
+    "id": 27,
+    "title": "Find whether an array is a subset of another array",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/array-subset-of-another-array/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_27.java"
+  },
+  {
+    "id": 28,
+    "title": "Find the triplet that sum to a given value",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/triplet-sum-in-array/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_28.java"
+  },
+  {
+    "id": 29,
+    "title": "Trapping Rain water problem",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/trapping-rain-water/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_29.java"
+  },
+  {
+    "id": 30,
+    "title": "Chocolate Distribution problem",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/chocolate-distribution-problem/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_30.java"
+  },
+  {
+    "id": 31,
+    "title": "Smallest Subarray with sum greater than a given value",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/smallest-subarray-with-sum-greater-than-x/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_31.java"
+  },
+  {
+    "id": 32,
+    "title": "Three way partitioning of an array around a given value",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/three-way-partitioning/1",
+    "file": "arrays/babbarArrayProblems/Array_Problem_32.java"
+  },
+  {
+    "id": 33,
+    "title": "Minimum swaps required bring elements less equal K together",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-swaps-required-to-bring-all-elements-less-than-or-equal-to-k-together/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_33.java"
+  },
+  {
+    "id": 34,
+    "title": "Minimum no. of operations required to make an array palindrome",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/palindromic-array/0",
+    "file": "arrays/babbarArrayProblems/Array_Problem_34.java"
+  },
+  {
+    "id": 35,
+    "title": "Median of 2 sorted arrays of equal size",
+    "topic": "Array",
+    "url": "https://practice.geeksforgeeks.org/problems/find-the-median0527/1",
+    "file": "arrays/babbarArrayProblems/Array_Problem_35.java"
+  },
+  {
+    "id": 36,
+    "title": "Median of 2 sorted arrays of different size",
+    "topic": "Array",
+    "url": "https://www.geeksforgeeks.org/median-of-two-sorted-arrays-of-different-sizes/",
+    "file": "arrays/babbarArrayProblems/Array_Problem_36.java"
+  },
+  {
+    "id": 37,
+    "title": "Spiral traversal on a Matrix",
+    "topic": "Matrix",
+    "url": "https://practice.geeksforgeeks.org/problems/spirally-traversing-a-matrix/0",
+    "file": "matrix/Matrix_Problem_01.java"
+  },
+  {
+    "id": 38,
+    "title": "Search an element in a matriix",
+    "topic": "Matrix",
+    "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+    "file": "matrix/Matrix_Problem_02.java"
+  },
+  {
+    "id": 39,
+    "title": "Find median in a row wise sorted matrix",
+    "topic": "Matrix",
+    "url": "https://practice.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1",
+    "file": "matrix/Matrix_Problem_03.java"
+  },
+  {
+    "id": 40,
+    "title": "Find row with maximum no. of 1's",
+    "topic": "Matrix",
+    "url": "https://practice.geeksforgeeks.org/problems/row-with-max-1s0023/1",
+    "file": "matrix/Matrix_Problem_04.java"
+  },
+  {
+    "id": 41,
+    "title": "Print elements in sorted order using row-column wise sorted matrix",
+    "topic": "Matrix",
+    "url": "https://practice.geeksforgeeks.org/problems/sorted-matrix/0",
+    "file": "matrix/Matrix_Problem_05.java"
+  },
+  {
+    "id": 42,
+    "title": "Maximum size rectangle",
+    "topic": "Matrix",
+    "url": "https://practice.geeksforgeeks.org/problems/max-rectangle/1",
+    "file": "matrix/Matrix_Problem_06.java"
+  },
+  {
+    "id": 43,
+    "title": "Find a specific pair in matrix",
+    "topic": "Matrix",
+    "url": "https://www.geeksforgeeks.org/find-a-specific-pair-in-matrix/",
+    "file": "matrix/Matrix_Problem_07.java"
+  },
+  {
+    "id": 44,
+    "title": "Rotate matrix by 90 degrees",
+    "topic": "Matrix",
+    "url": "https://www.geeksforgeeks.org/rotate-a-matrix-by-90-degree-in-clockwise-direction-without-using-any-extra-space/",
+    "file": "matrix/Matrix_Problem_08.java"
+  },
+  {
+    "id": 45,
+    "title": "Kth smallest element in a row-cpumn wise sorted matrix",
+    "topic": "Matrix",
+    "url": "https://practice.geeksforgeeks.org/problems/kth-element-in-matrix/1",
+    "file": "matrix/Matrix_Problem_09.java"
+  },
+  {
+    "id": 46,
+    "title": "Common elements in all rows of a given matrix",
+    "topic": "Matrix",
+    "url": "https://www.geeksforgeeks.org/common-elements-in-all-rows-of-a-given-matrix/",
+    "file": "matrix/Matrix_Problem_10.java"
+  },
+  {
+    "id": 47,
+    "title": "Reverse a String",
+    "topic": "String",
+    "url": "https://leetcode.com/problems/reverse-string/",
+    "file": "strings/Problem_1.java"
+  },
+  {
+    "id": 48,
+    "title": "Check whether a String is Palindrome or not",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/palindrome-string0817/1",
+    "file": "strings/Problem_2.java"
+  },
+  {
+    "id": 49,
+    "title": "Find Duplicate characters in a string",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/print-all-the-duplicates-in-the-input-string/",
+    "file": "strings/Problem_3.java"
+  },
+  {
+    "id": 50,
+    "title": "Why strings are immutable in Java?",
+    "topic": "String",
+    "url": "",
+    "file": ""
+  },
+  {
+    "id": 51,
+    "title": "Write a Code to check whether one string is a rotation of another",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/a-program-to-check-if-strings-are-rotations-of-each-other/",
+    "file": "strings/Problem_5.java"
+  },
+  {
+    "id": 52,
+    "title": "Write a Program to check whether a string is a valid shuffle of two strings or not",
+    "topic": "String",
+    "url": "https://www.programiz.com/java-programming/examples/check-valid-shuffle-of-strings",
+    "file": "strings/Problem_6.java"
+  },
+  {
+    "id": 53,
+    "title": "Count and Say problem",
+    "topic": "String",
+    "url": "https://leetcode.com/problems/count-and-say/",
+    "file": "strings/Problem_7.java"
+  },
+  {
+    "id": 54,
+    "title": "Write a program to find the longest Palindrome in a string.[ Longest palindromic Substring]",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-palindrome-in-a-string/0",
+    "file": "strings/Problem_8_BF.java"
+  },
+  {
+    "id": 55,
+    "title": "Find Longest Recurring Subsequence in String",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-repeating-subsequence/0",
+    "file": "strings/Problem_9.java"
+  },
+  {
+    "id": 56,
+    "title": "Print all Subsequences of a string.",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/print-subsequences-string/",
+    "file": "strings/Problem_10.java"
+  },
+  {
+    "id": 57,
+    "title": "Print all the permutations of the given string",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/permutations-of-a-given-string/0",
+    "file": "strings/Problem_11_1.java"
+  },
+  {
+    "id": 58,
+    "title": "Split the Binary string into two substring with equal 0’s and 1’s",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/split-the-binary-string-into-substrings-with-equal-number-of-0s-and-1s/",
+    "file": "strings/Problem_12.java"
+  },
+  {
+    "id": 59,
+    "title": "Word Wrap Problem [VERY IMP].",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/word-wrap/0",
+    "file": "strings/Problem_13.java"
+  },
+  {
+    "id": 60,
+    "title": "EDIT Distance [Very Imp]",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/edit-distance3702/1",
+    "file": "strings/Problem_14.java"
+  },
+  {
+    "id": 61,
+    "title": "Find next greater number with same set of digits. [Very Very IMP]",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/next-permutation/0",
+    "file": "strings/Problem_15.java"
+  },
+  {
+    "id": 62,
+    "title": "Balanced Parenthesis problem.[Imp]",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/parenthesis-checker/0",
+    "file": "strings/Problem_16.java"
+  },
+  {
+    "id": 63,
+    "title": "Word break Problem[ Very Imp]",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/word-break/0",
+    "file": "strings/Problem_17.java"
+  },
+  {
+    "id": 64,
+    "title": "Rabin Karp Algo",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/rabin-karp-algorithm-for-pattern-searching/",
+    "file": "strings/Problem_18.java"
+  },
+  {
+    "id": 65,
+    "title": "KMP Algo",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-prefix-suffix2527/1",
+    "file": "strings/Problem_19.java"
+  },
+  {
+    "id": 66,
+    "title": "Convert a Sentence into its equivalent mobile numeric keypad sequence.",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/convert-a-sentence-into-its-equivalent-mobile-numeric-keypad-sequence0547/1",
+    "file": "strings/Problem_20.java"
+  },
+  {
+    "id": 67,
+    "title": "Minimum number of bracket reversals needed to make an expression balanced.",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/count-the-reversals/0",
+    "file": "strings/Problem_21.java"
+  },
+  {
+    "id": 68,
+    "title": "Count All Palindromic Subsequence in a given String.",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/count-palindromic-subsequences/1",
+    "file": "strings/Problem_22.java"
+  },
+  {
+    "id": 69,
+    "title": "Count of number of given string in 2D character array",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/count-occurences-of-a-given-word-in-a-2-d-array/1",
+    "file": "strings/Problem_23.java"
+  },
+  {
+    "id": 70,
+    "title": "Search a Word in a 2D Grid of characters.",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/find-the-string-in-grid/0",
+    "file": "strings/Problem_24.java"
+  },
+  {
+    "id": 71,
+    "title": "Boyer Moore Algorithm for Pattern Searching.",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/boyer-moore-algorithm-for-pattern-searching/",
+    "file": "strings/Problem_25.java"
+  },
+  {
+    "id": 72,
+    "title": "Converting Roman Numerals to Decimal",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/roman-number-to-integer/0",
+    "file": "strings/Problem_26.java"
+  },
+  {
+    "id": 73,
+    "title": "Longest Common Prefix",
+    "topic": "String",
+    "url": "https://leetcode.com/problems/longest-common-prefix/",
+    "file": "strings/Problem_27.java"
+  },
+  {
+    "id": 74,
+    "title": "Number of flips to make binary string alternate",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/min-number-of-flips/0",
+    "file": "strings/Problem_28.java"
+  },
+  {
+    "id": 75,
+    "title": "Find the first repeated word in string.",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/second-most-repeated-string-in-a-sequence/0",
+    "file": "strings/Problem_29.java"
+  },
+  {
+    "id": 76,
+    "title": "Minimum number of swaps for bracket balancing.",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-swaps-for-bracket-balancing/0",
+    "file": "strings/Problem_30.java"
+  },
+  {
+    "id": 77,
+    "title": "Find the longest common subsequence between two strings.",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-common-subsequence/0",
+    "file": "strings/Problem_31.java"
+  },
+  {
+    "id": 78,
+    "title": "Program to generate all possible valid IP addresses from given string.",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/generate-ip-addresses/1",
+    "file": "strings/Problem_32.java"
+  },
+  {
+    "id": 79,
+    "title": "Write a program to find the smallest window that contains all characters of string itself.",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/smallest-distant-window/0",
+    "file": "strings/Problem_33.java"
+  },
+  {
+    "id": 80,
+    "title": "Rearrange characters in a string such that no two adjacent are same",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/rearrange-characters/0",
+    "file": "strings/Problem_34.java"
+  },
+  {
+    "id": 81,
+    "title": "Minimum characters to be added at front to make string palindrome",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/minimum-characters-added-front-make-string-palindrome/",
+    "file": "strings/Problem_35.java"
+  },
+  {
+    "id": 82,
+    "title": "Given a sequence of words, print all anagrams together",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/k-anagrams-1/0",
+    "file": "strings/Problem_36.java"
+  },
+  {
+    "id": 83,
+    "title": "Find the smallest window in a string containing all characters of another string",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/smallest-window-in-a-string-containing-all-the-characters-of-another-string/0",
+    "file": "strings/Problem_37.java"
+  },
+  {
+    "id": 84,
+    "title": "Recursively remove all adjacent duplicates",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/consecutive-elements/0",
+    "file": "strings/Problem_38.java"
+  },
+  {
+    "id": 85,
+    "title": "String matching where one string contains wildcard characters",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/wildcard-string-matching/0",
+    "file": "strings/Problem_39.java"
+  },
+  {
+    "id": 86,
+    "title": "Function to find Number of customers who could not get a computer",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/function-to-find-number-of-customers-who-could-not-get-a-computer/",
+    "file": "strings/Problem_40.java"
+  },
+  {
+    "id": 87,
+    "title": "Transform One String to Another using Minimum Number of Given Operation",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/transform-one-string-to-another-using-minimum-number-of-given-operation/",
+    "file": "strings/Problem_41.java"
+  },
+  {
+    "id": 88,
+    "title": "Check if two given strings are isomorphic to each other",
+    "topic": "String",
+    "url": "https://practice.geeksforgeeks.org/problems/isomorphic-strings/0",
+    "file": "strings/Problem_42.java"
+  },
+  {
+    "id": 89,
+    "title": "Recursively print all sentences that can be formed from list of word lists",
+    "topic": "String",
+    "url": "https://www.geeksforgeeks.org/recursively-print-all-sentences-that-can-be-formed-from-list-of-word-lists/",
+    "file": "strings/Problem_43.java"
+  },
+  {
+    "id": 90,
+    "title": "Find first and last positions of an element in a sorted array",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/first-and-last-occurrences-of-x/0",
+    "file": "searchingSortingProblems/SSP_Problem_01_1.java"
+  },
+  {
+    "id": 91,
+    "title": "Find a Fixed Point (Value equal to index) in a given array",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/value-equal-to-index-value1330/1",
+    "file": "searchingSortingProblems/SSP_Problem_02_1.java"
+  },
+  {
+    "id": 92,
+    "title": "Search in a rotated sorted array",
+    "topic": "Searching & Sorting",
+    "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+    "file": "searchingSortingProblems/SSP_Problem_03.java"
+  },
+  {
+    "id": 93,
+    "title": "square root of an integer",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/square-root/1",
+    "file": "searchingSortingProblems/SSP_Problem_04_1.java"
+  },
+  {
+    "id": 94,
+    "title": "Maximum and minimum of an array using minimum number of comparisons",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/middle-of-three2926/1",
+    "file": "searchingSortingProblems/SSP_Problem_05.java"
+  },
+  {
+    "id": 95,
+    "title": "Optimum location of point to minimize total distance",
+    "topic": "Searching & Sorting",
+    "url": "https://www.geeksforgeeks.org/optimum-location-point-minimize-total-distance/",
+    "file": "searchingSortingProblems/SSP_Problem_06.java"
+  },
+  {
+    "id": 96,
+    "title": "Find the repeating and the missing",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/find-missing-and-repeating2512/1",
+    "file": "searchingSortingProblems/SSP_Problem_07.java"
+  },
+  {
+    "id": 97,
+    "title": "find majority element",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/majority-element/0",
+    "file": "searchingSortingProblems/SSP_Problem_08.java"
+  },
+  {
+    "id": 98,
+    "title": "Searching in an array where adjacent differ by at most k",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/searching-in-an-array-where-adjacent-differ-by-at-most-k0456/1",
+    "file": "searchingSortingProblems/SSP_Problem_09.java"
+  },
+  {
+    "id": 99,
+    "title": "find a pair with a given difference",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/find-pair-given-difference/0",
+    "file": "searchingSortingProblems/SSP_Problem_10.java"
+  },
+  {
+    "id": 100,
+    "title": "find four elements that sum to a given value",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/find-all-four-sum-numbers/0",
+    "file": "searchingSortingProblems/SSP_Problem_11.java"
+  },
+  {
+    "id": 101,
+    "title": "maximum sum such that no 2 elements are adjacent",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/stickler-theif/0",
+    "file": "searchingSortingProblems/SSP_Problem_12.java"
+  },
+  {
+    "id": 102,
+    "title": "Count triplet with sum smaller than a given value",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/count-triplets-with-sum-smaller-than-x5549/1",
+    "file": "searchingSortingProblems/SSP_Problem_13.java"
+  },
+  {
+    "id": 103,
+    "title": "merge 2 sorted arrays",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/merge-two-sorted-arrays5135/1",
+    "file": "searchingSortingProblems/SSP_Problem_14.java"
+  },
+  {
+    "id": 104,
+    "title": "print all subarrays with 0 sum",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/zero-sum-subarrays/0",
+    "file": "searchingSortingProblems/SSP_Problem_15.java"
+  },
+  {
+    "id": 105,
+    "title": "Product array Puzzle",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/product-array-puzzle/0",
+    "file": "searchingSortingProblems/SSP_Problem_16.java"
+  },
+  {
+    "id": 106,
+    "title": "Sort array according to count of set bits",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/sort-by-set-bit-count/0",
+    "file": "searchingSortingProblems/SSP_Problem_17.java"
+  },
+  {
+    "id": 107,
+    "title": "minimum no. of swaps required to sort the array",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-swaps/1",
+    "file": "searchingSortingProblems/SSP_Problem_18.java"
+  },
+  {
+    "id": 108,
+    "title": "Bishu and Soldiers",
+    "topic": "Searching & Sorting",
+    "url": "https://www.hackerearth.com/practice/algorithms/searching/binary-search/practice-problems/algorithm/bishu-and-soldiers/",
+    "file": "searchingSortingProblems/SSP_Problem_19.java"
+  },
+  {
+    "id": 109,
+    "title": "Rasta and Kheshtak",
+    "topic": "Searching & Sorting",
+    "url": "https://www.hackerearth.com/practice/algorithms/searching/binary-search/practice-problems/algorithm/rasta-and-kheshtak/",
+    "file": "searchingSortingProblems/SSP_Problem_20.java"
+  },
+  {
+    "id": 110,
+    "title": "Kth smallest number again",
+    "topic": "Searching & Sorting",
+    "url": "https://www.hackerearth.com/practice/algorithms/searching/binary-search/practice-problems/algorithm/kth-smallest-number-again-2/",
+    "file": "searchingSortingProblems/SSP_Problem_21.java"
+  },
+  {
+    "id": 111,
+    "title": "Find pivot element in a sorted array",
+    "topic": "Searching & Sorting",
+    "url": "https://theoryofprogramming.com/2017/12/16/find-pivot-element-sorted-rotated-array/",
+    "file": "searchingSortingProblems/SSP_Problem_22.java"
+  },
+  {
+    "id": 112,
+    "title": "K-th Element of Two Sorted Arrays",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array/0",
+    "file": "searchingSortingProblems/SSP_Problem_23.java"
+  },
+  {
+    "id": 113,
+    "title": "Aggressive cows",
+    "topic": "Searching & Sorting",
+    "url": "https://www.spoj.com/problems/AGGRCOW/",
+    "file": "searchingSortingProblems/SSP_Problem_24.java"
+  },
+  {
+    "id": 114,
+    "title": "Book Allocation Problem",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/allocate-minimum-number-of-pages/0",
+    "file": "searchingSortingProblems/SSP_Problem_25.java"
+  },
+  {
+    "id": 115,
+    "title": "EKOSPOJ:",
+    "topic": "Searching & Sorting",
+    "url": "https://www.spoj.com/problems/EKO/",
+    "file": "searchingSortingProblems/SSP_Problem_26.java"
+  },
+  {
+    "id": 116,
+    "title": "Job Scheduling Algo",
+    "topic": "Searching & Sorting",
+    "url": "https://www.geeksforgeeks.org/weighted-job-scheduling-log-n-time/",
+    "file": "searchingSortingProblems/SSP_Problem_27.java"
+  },
+  {
+    "id": 117,
+    "title": "Missing Number in AP",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/arithmetic-number/0",
+    "file": "searchingSortingProblems/SSP_Problem_28.java"
+  },
+  {
+    "id": 118,
+    "title": "Smallest number with atleastn trailing zeroes infactorial",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/smallest-factorial-number5929/1",
+    "file": "searchingSortingProblems/SSP_Problem_29.java"
+  },
+  {
+    "id": 119,
+    "title": "Painters Partition Problem:",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/allocate-minimum-number-of-pages/0",
+    "file": "searchingSortingProblems/SSP_Problem_30.java"
+  },
+  {
+    "id": 120,
+    "title": "ROTI-Prata SPOJ",
+    "topic": "Searching & Sorting",
+    "url": "https://www.spoj.com/problems/PRATA/",
+    "file": "searchingSortingProblems/SSP_Problem_31.java"
+  },
+  {
+    "id": 121,
+    "title": "DoubleHelix SPOJ",
+    "topic": "Searching & Sorting",
+    "url": "https://www.spoj.com/problems/ANARC05B/",
+    "file": "searchingSortingProblems/SSP_Problem_32.java"
+  },
+  {
+    "id": 122,
+    "title": "Subset Sums",
+    "topic": "Searching & Sorting",
+    "url": "https://www.spoj.com/problems/SUBSUMS/",
+    "file": "searchingSortingProblems/SSP_Problem_33.java"
+  },
+  {
+    "id": 123,
+    "title": "Findthe inversion count",
+    "topic": "Searching & Sorting",
+    "url": "https://practice.geeksforgeeks.org/problems/inversion-of-array/0",
+    "file": "searchingSortingProblems/SSP_Problem_34.java"
+  },
+  {
+    "id": 124,
+    "title": "Implement Merge-sort in-place",
+    "topic": "Searching & Sorting",
+    "url": "https://www.geeksforgeeks.org/in-place-merge-sort/",
+    "file": "searchingSortingProblems/SSP_Problem_35.java"
+  },
+  {
+    "id": 125,
+    "title": "Partitioning and Sorting Arrays with Many Repeated Entries",
+    "topic": "Searching & Sorting",
+    "url": "https://www.baeldung.com/java-sorting-arrays-with-repeated-entries",
+    "file": "searchingSortingProblems/SSP_Problem_36.java"
+  },
+  {
+    "id": 126,
+    "title": "Write a Program to reverse the Linked List. (Both Iterative and recursive)",
+    "topic": "LinkedList",
+    "url": "https://www.geeksforgeeks.org/reverse-a-linked-list/",
+    "file": "linkedList/Problem_1_1.java"
+  },
+  {
+    "id": 127,
+    "title": "Reverse a Linked List in group of Given Size. [Very Imp]",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/reverse-a-linked-list-in-groups-of-given-size/1",
+    "file": "linkedList/Problem_2.java"
+  },
+  {
+    "id": 128,
+    "title": "Write a program to Detect loop in a linked list.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/detect-loop-in-linked-list/1",
+    "file": "linkedList/Problem_3.java"
+  },
+  {
+    "id": 129,
+    "title": "Write a program to Delete loop in a linked list.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/remove-loop-in-linked-list/1",
+    "file": "linkedList/Problem_4.java"
+  },
+  {
+    "id": 130,
+    "title": "Find the starting point of the loop.",
+    "topic": "LinkedList",
+    "url": "https://www.geeksforgeeks.org/find-first-node-of-loop-in-a-linked-list/",
+    "file": "linkedList/Problem_5.java"
+  },
+  {
+    "id": 131,
+    "title": "Remove Duplicates in a sorted Linked List.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/remove-duplicate-element-from-sorted-linked-list/1",
+    "file": "linkedList/Problem_6.java"
+  },
+  {
+    "id": 132,
+    "title": "Remove Duplicates in a Un-sorted Linked List.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/remove-duplicates-from-an-unsorted-linked-list/1",
+    "file": "linkedList/Problem_7.java"
+  },
+  {
+    "id": 133,
+    "title": "Write a Program to Move the last element to Front in a Linked List.",
+    "topic": "LinkedList",
+    "url": "https://www.geeksforgeeks.org/move-last-element-to-front-of-a-given-linked-list/",
+    "file": "linkedList/Problem_8.java"
+  },
+  {
+    "id": 134,
+    "title": "Add “1” to a number represented as a Linked List.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1",
+    "file": "linkedList/Problem_9.java"
+  },
+  {
+    "id": 135,
+    "title": "Add two numbers represented by linked lists.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/add-two-numbers-represented-by-linked-lists/1",
+    "file": "linkedList/Problem_10.java"
+  },
+  {
+    "id": 136,
+    "title": "Intersection of two Sorted Linked List.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/intersection-of-two-sorted-linked-lists/1",
+    "file": "linkedList/Problem_11.java"
+  },
+  {
+    "id": 137,
+    "title": "Intersection Point of two Linked Lists.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1",
+    "file": "linkedList/Problem_11.java"
+  },
+  {
+    "id": 138,
+    "title": "Merge Sort For Linked lists.[Very Important]",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/sort-a-linked-list/1",
+    "file": "linkedList/Problem_12.java"
+  },
+  {
+    "id": 139,
+    "title": "Quicksort for Linked Lists.[Very Important]",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/quick-sort-on-linked-list/1",
+    "file": "linkedList/Problem_13.java"
+  },
+  {
+    "id": 140,
+    "title": "Find the middle Element of a linked list.",
+    "topic": "LinkedList",
+    "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+    "file": "linkedList/Problem_14.java"
+  },
+  {
+    "id": 141,
+    "title": "Check if a linked list is a circular linked list.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/circular-linked-list/1",
+    "file": "linkedList/Problem_15.java"
+  },
+  {
+    "id": 142,
+    "title": "Split a Circular linked list into two halves.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/split-a-circular-linked-list-into-two-halves/1",
+    "file": "linkedList/Problem_16.java"
+  },
+  {
+    "id": 143,
+    "title": "Write a Program to check whether the Singly Linked list is a palindrome or not.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1",
+    "file": "linkedList/Problem_17.java"
+  },
+  {
+    "id": 144,
+    "title": "Deletion from a Circular Linked List.",
+    "topic": "LinkedList",
+    "url": "https://www.geeksforgeeks.org/deletion-circular-linked-list/",
+    "file": "linkedList/Problem_18.java"
+  },
+  {
+    "id": 145,
+    "title": "Reverse a Doubly Linked list.",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1",
+    "file": "linkedList/Problem_19.java"
+  },
+  {
+    "id": 146,
+    "title": "Find pairs with a given sum in a DLL.",
+    "topic": "LinkedList",
+    "url": "https://www.geeksforgeeks.org/find-pairs-given-sum-doubly-linked-list/",
+    "file": "linkedList/Problem_20.java"
+  },
+  {
+    "id": 147,
+    "title": "Count triplets in a sorted DLL whose sum is equal to given value “X”.",
+    "topic": "LinkedList",
+    "url": "https://www.geeksforgeeks.org/count-triplets-sorted-doubly-linked-list-whose-sum-equal-given-value-x/",
+    "file": "linkedList/Problem_21.java"
+  },
+  {
+    "id": 148,
+    "title": "Sort a “k”sorted Doubly Linked list.[Very IMP]",
+    "topic": "LinkedList",
+    "url": "https://www.geeksforgeeks.org/sort-k-sorted-doubly-linked-list/",
+    "file": "linkedList/Problem_22.java"
+  },
+  {
+    "id": 149,
+    "title": "Rotate DoublyLinked list by N nodes.",
+    "topic": "LinkedList",
+    "url": "https://www.geeksforgeeks.org/rotate-doubly-linked-list-n-nodes/",
+    "file": "linkedList/Problem_23.java"
+  },
+  {
+    "id": 150,
+    "title": "Rotate a Doubly Linked list in group of Given Size.[Very IMP]",
+    "topic": "LinkedList",
+    "url": "https://www.geeksforgeeks.org/reverse-doubly-linked-list-groups-given-size/",
+    "file": "linkedList/Problem_24.java"
+  },
+  {
+    "id": 151,
+    "title": "Can we reverse a linked list in less than O(n) ?",
+    "topic": "LinkedList",
+    "url": "",
+    "file": ""
+  },
+  {
+    "id": 152,
+    "title": "Why Quicksort is preferred for. Arrays and Merge Sort for LinkedLists ?",
+    "topic": "LinkedList",
+    "url": "",
+    "file": ""
+  },
+  {
+    "id": 153,
+    "title": "Flatten a Linked List",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/flattening-a-linked-list/1",
+    "file": "linkedList/Problem_27.java"
+  },
+  {
+    "id": 154,
+    "title": "Sort a LL of 0's, 1's and 2's",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1",
+    "file": "linkedList/Problem_28.java"
+  },
+  {
+    "id": 155,
+    "title": "Clone a linked list with next and random pointer",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/clone-a-linked-list-with-next-and-random-pointer/1",
+    "file": "linkedList/Problem_29.java"
+  },
+  {
+    "id": 156,
+    "title": "Merge K sorted Linked list",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1",
+    "file": "linkedList/Problem_30.java"
+  },
+  {
+    "id": 157,
+    "title": "Multiply 2 no. represented by LL",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/multiply-two-linked-lists/1",
+    "file": "linkedList/Problem_31.java"
+  },
+  {
+    "id": 158,
+    "title": "Delete nodes which have a greater value on right side",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/delete-nodes-having-greater-value-on-right/1",
+    "file": "linkedList/Problem_32.java"
+  },
+  {
+    "id": 159,
+    "title": "Segregate even and odd nodes in a Linked List",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list/0",
+    "file": "linkedList/Problem_33.java"
+  },
+  {
+    "id": 160,
+    "title": "Program for n’th node from the end of a Linked List",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1",
+    "file": "linkedList/Problem_34.java"
+  },
+  {
+    "id": 161,
+    "title": "Find the first non-repeating character from a stream of characters",
+    "topic": "LinkedList",
+    "url": "https://practice.geeksforgeeks.org/problems/first-non-repeating-character-in-a-stream/0",
+    "file": "linkedList/Problem_35.java"
+  },
+  {
+    "id": 162,
+    "title": "level order traversal",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/level-order-traversal/1",
+    "file": "trees/binaryTree/BT_Problem_01.java"
+  },
+  {
+    "id": 163,
+    "title": "Reverse Level Order traversal",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/reverse-level-order-traversal/1",
+    "file": "trees/binaryTree/BT_Problem_02.java"
+  },
+  {
+    "id": 164,
+    "title": "Height of a tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/height-of-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_03.java"
+  },
+  {
+    "id": 165,
+    "title": "Diameter of a tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/diameter-of-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_04.java"
+  },
+  {
+    "id": 166,
+    "title": "Mirror of a tree",
+    "topic": "Binary Trees",
+    "url": "https://www.geeksforgeeks.org/create-a-mirror-tree-from-the-given-binary-tree/",
+    "file": "trees/binaryTree/BT_Problem_05.java"
+  },
+  {
+    "id": 167,
+    "title": "Inorder Traversal of a tree both using recursion and Iteration",
+    "topic": "Binary Trees",
+    "url": "https://www.techiedelight.com/inorder-tree-traversal-iterative-recursive/",
+    "file": "trees/binaryTree/BT_Problem_06_a.java"
+  },
+  {
+    "id": 168,
+    "title": "Preorder Traversal of a tree both using recursion and Iteration",
+    "topic": "Binary Trees",
+    "url": "https://www.techiedelight.com/preorder-tree-traversal-iterative-recursive/",
+    "file": "trees/binaryTree/BT_Problem_07.java"
+  },
+  {
+    "id": 169,
+    "title": "Postorder Traversal of a tree both using recursion and Iteration",
+    "topic": "Binary Trees",
+    "url": "https://www.techiedelight.com/postorder-tree-traversal-iterative-recursive/",
+    "file": "trees/binaryTree/BT_Problem_08_a.java"
+  },
+  {
+    "id": 170,
+    "title": "Left View of a tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/left-view-of-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_09.java"
+  },
+  {
+    "id": 171,
+    "title": "Right View of Tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/right-view-of-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_10.java"
+  },
+  {
+    "id": 172,
+    "title": "Top View of a tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/top-view-of-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_11.java"
+  },
+  {
+    "id": 173,
+    "title": "Bottom View of a tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_12.java"
+  },
+  {
+    "id": 174,
+    "title": "Zig-Zag traversal of a binary tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/zigzag-tree-traversal/1",
+    "file": "trees/binaryTree/BT_Problem_13.java"
+  },
+  {
+    "id": 175,
+    "title": "Check if a tree is balanced or not",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/check-for-balanced-tree/1",
+    "file": "trees/binaryTree/BT_Problem_14.java"
+  },
+  {
+    "id": 176,
+    "title": "Diagonal Traversal of a Binary tree",
+    "topic": "Binary Trees",
+    "url": "https://www.geeksforgeeks.org/diagonal-traversal-of-binary-tree/",
+    "file": "trees/binaryTree/BT_Problem_15.java"
+  },
+  {
+    "id": 177,
+    "title": "Boundary traversal of a Binary tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_16.java"
+  },
+  {
+    "id": 178,
+    "title": "Construct Binary Tree from String with Bracket Representation",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/construct-binary-tree-from-string-with-bracket-representation/1",
+    "file": "trees/binaryTree/BT_Problem_17.java"
+  },
+  {
+    "id": 179,
+    "title": "Convert Binary tree into Doubly Linked List",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/binary-tree-to-dll/1",
+    "file": "trees/binaryTree/BT_Problem_18.java"
+  },
+  {
+    "id": 180,
+    "title": "Convert Binary tree into Sum tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/transform-to-sum-tree/1",
+    "file": "trees/binaryTree/BT_Problem_19.java"
+  },
+  {
+    "id": 181,
+    "title": "Construct Binary tree from Inorder and preorder traversal",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/construct-tree-1/1",
+    "file": "trees/binaryTree/BT_Problem_20.java"
+  },
+  {
+    "id": 182,
+    "title": "Find minimum swaps required to convert a Binary tree into BST",
+    "topic": "Binary Trees",
+    "url": "https://www.geeksforgeeks.org/minimum-swap-required-convert-binary-tree-binary-search-tree/",
+    "file": "trees/binaryTree/BT_Problem_21.java"
+  },
+  {
+    "id": 183,
+    "title": "Check if Binary tree is Sum tree or not",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/sum-tree/1",
+    "file": "trees/binaryTree/BT_Problem_22.java"
+  },
+  {
+    "id": 184,
+    "title": "Check if all leaf nodes are at same level or not",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/leaf-at-same-level/1",
+    "file": "trees/binaryTree/BT_Problem_23.java"
+  },
+  {
+    "id": 185,
+    "title": "Check if a Binary Tree contains duplicate subtrees of size 2 or more [ IMP ]",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/duplicate-subtree-in-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_24.java"
+  },
+  {
+    "id": 186,
+    "title": "Check if 2 trees are mirror or not",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/check-mirror-in-n-ary-tree/0",
+    "file": "trees/binaryTree/BT_Problem_25.java"
+  },
+  {
+    "id": 187,
+    "title": "Sum of Nodes on the Longest path from root to leaf node",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/sum-of-the-longest-bloodline-of-a-tree/1",
+    "file": "trees/binaryTree/BT_Problem_26.java"
+  },
+  {
+    "id": 188,
+    "title": "Check if given graph is tree or not. [ IMP ]",
+    "topic": "Binary Trees",
+    "url": "https://www.geeksforgeeks.org/check-given-graph-tree/",
+    "file": "trees/binaryTree/BT_Problem_27.java"
+  },
+  {
+    "id": 189,
+    "title": "Find Largest subtree sum in a tree",
+    "topic": "Binary Trees",
+    "url": "https://www.geeksforgeeks.org/find-largest-subtree-sum-tree/",
+    "file": "trees/binaryTree/BT_Problem_28.java"
+  },
+  {
+    "id": 190,
+    "title": "Maximum Sum of nodes in Binary tree such that no two are adjacent",
+    "topic": "Binary Trees",
+    "url": "https://www.geeksforgeeks.org/maximum-sum-nodes-binary-tree-no-two-adjacent/",
+    "file": "trees/binaryTree/BT_Problem_29.java"
+  },
+  {
+    "id": 191,
+    "title": "Print all \"K\" Sum paths in a Binary tree",
+    "topic": "Binary Trees",
+    "url": "https://www.geeksforgeeks.org/print-k-sum-paths-binary-tree/",
+    "file": "trees/binaryTree/BT_Problem_30.java"
+  },
+  {
+    "id": 192,
+    "title": "Find LCA in a Binary tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_31.java"
+  },
+  {
+    "id": 193,
+    "title": "Find distance between 2 nodes in a Binary tree",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/min-distance-between-two-given-nodes-of-a-binary-tree/1",
+    "file": "trees/binaryTree/BT_Problem_32.java"
+  },
+  {
+    "id": 194,
+    "title": "Kth Ancestor of node in a Binary tree",
+    "topic": "Binary Trees",
+    "url": "https://www.geeksforgeeks.org/kth-ancestor-node-binary-tree-set-2/",
+    "file": "trees/binaryTree/BT_Problem_33.java"
+  },
+  {
+    "id": 195,
+    "title": "Find all Duplicate subtrees in a Binary tree [ IMP ]",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/duplicate-subtrees/1",
+    "file": "trees/binaryTree/BT_Problem_34.java"
+  },
+  {
+    "id": 196,
+    "title": "Tree Isomorphism Problem",
+    "topic": "Binary Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/check-if-tree-is-isomorphic/1",
+    "file": "trees/binaryTree/BT_Problem_35.java"
+  },
+  {
+    "id": 197,
+    "title": "Fina a value in a BST",
+    "topic": "Binary Search Trees",
+    "url": "https://www.geeksforgeeks.org/binary-search-tree-set-1-search-and-insertion/",
+    "file": "trees/binarySearchTree/Problem_1.java"
+  },
+  {
+    "id": 198,
+    "title": "Deletion of a node in a BST",
+    "topic": "Binary Search Trees",
+    "url": "https://leetcode.com/problems/delete-node-in-a-bst/",
+    "file": "trees/binarySearchTree/Problem_2.java"
+  },
+  {
+    "id": 199,
+    "title": "Find min and max value in a BST",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-element-in-bst/1",
+    "file": "trees/binarySearchTree/Problem_3.java"
+  },
+  {
+    "id": 200,
+    "title": "Find inorder successor and inorder predecessor in a BST",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/predecessor-and-successor/1",
+    "file": "trees/binarySearchTree/Problem_4.java"
+  },
+  {
+    "id": 201,
+    "title": "Check if a tree is a BST or not",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/check-for-bst/1",
+    "file": "trees/binarySearchTree/Problem_5.java"
+  },
+  {
+    "id": 202,
+    "title": "Populate Inorder successor of all nodes",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/populate-inorder-successor-for-all-nodes/1",
+    "file": "trees/binarySearchTree/Problem_6.java"
+  },
+  {
+    "id": 203,
+    "title": "Find LCA of 2 nodes in a BST",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-bst/1",
+    "file": "trees/binarySearchTree/Problem_7.java"
+  },
+  {
+    "id": 204,
+    "title": "Construct BST from preorder traversal",
+    "topic": "Binary Search Trees",
+    "url": "https://www.geeksforgeeks.org/construct-bst-from-given-preorder-traversa/",
+    "file": "trees/binarySearchTree/Problem_8.java"
+  },
+  {
+    "id": 205,
+    "title": "Convert Binary tree into BST",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/binary-tree-to-bst/1",
+    "file": "trees/binarySearchTree/Problem_9.java"
+  },
+  {
+    "id": 206,
+    "title": "Convert a normal BST into a Balanced BST",
+    "topic": "Binary Search Trees",
+    "url": "https://www.geeksforgeeks.org/convert-normal-bst-balanced-bst/",
+    "file": "trees/binarySearchTree/Problem_10.java"
+  },
+  {
+    "id": 207,
+    "title": "Merge two BST [ V.V.V>IMP ]",
+    "topic": "Binary Search Trees",
+    "url": "https://www.geeksforgeeks.org/merge-two-balanced-binary-search-trees/",
+    "file": "trees/binarySearchTree/Problem_11.java"
+  },
+  {
+    "id": 208,
+    "title": "Find Kth largest element in a BST",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/kth-largest-element-in-bst/1",
+    "file": "trees/binarySearchTree/Problem_12.java"
+  },
+  {
+    "id": 209,
+    "title": "Find Kth smallest element in a BST",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/find-k-th-smallest-element-in-bst/1",
+    "file": "trees/binarySearchTree/Problem_13.java"
+  },
+  {
+    "id": 210,
+    "title": "Count pairs from 2 BST whose sum is equal to given value \"X\"",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/brothers-from-different-root/1",
+    "file": "trees/binarySearchTree/Problem_14.java"
+  },
+  {
+    "id": 211,
+    "title": "Find the median of BST in O(n) time and O(1) space",
+    "topic": "Binary Search Trees",
+    "url": "https://www.geeksforgeeks.org/find-median-bst-time-o1-space/",
+    "file": "trees/binarySearchTree/Problem_15.java"
+  },
+  {
+    "id": 212,
+    "title": "Count BST ndoes that lie in a given range",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/count-bst-nodes-that-lie-in-a-given-range/1",
+    "file": "trees/binarySearchTree/Problem_16.java"
+  },
+  {
+    "id": 213,
+    "title": "Replace every element with the least greater element on its right",
+    "topic": "Binary Search Trees",
+    "url": "https://www.geeksforgeeks.org/replace-every-element-with-the-least-greater-element-on-its-right/",
+    "file": "trees/binarySearchTree/Problem_17.java"
+  },
+  {
+    "id": 214,
+    "title": "Given \"n\" appointments, find the conflicting appointments",
+    "topic": "Binary Search Trees",
+    "url": "https://www.geeksforgeeks.org/given-n-appointments-find-conflicting-appointments/",
+    "file": "trees/binarySearchTree/Problem_18.java"
+  },
+  {
+    "id": 215,
+    "title": "Check preorder is valid or not",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/preorder-to-postorder/0",
+    "file": "trees/binarySearchTree/Problem_19.java"
+  },
+  {
+    "id": 216,
+    "title": "Check whether BST contains Dead end",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/check-whether-bst-contains-dead-end/1",
+    "file": "trees/binarySearchTree/Problem_20.java"
+  },
+  {
+    "id": 217,
+    "title": "Largest BST in a Binary Tree [ V.V.V.V.V IMP ]",
+    "topic": "Binary Search Trees",
+    "url": "https://practice.geeksforgeeks.org/problems/largest-bst/1",
+    "file": "trees/binarySearchTree/Problem_21.java"
+  },
+  {
+    "id": 218,
+    "title": "Flatten BST to sorted list",
+    "topic": "Binary Search Trees",
+    "url": "https://www.geeksforgeeks.org/flatten-bst-to-sorted-list-increasing-order/",
+    "file": "trees/binarySearchTree/Problem_22.java"
+  },
+  {
+    "id": 219,
+    "title": "Activity Selection Problem",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/activity-selection-1587115620/1/",
+    "file": "greedy/Problem_01.java"
+  },
+  {
+    "id": 220,
+    "title": "Job SequencingProblem",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/job-sequencing-problem/0",
+    "file": "greedy/Problem_02.java"
+  },
+  {
+    "id": 221,
+    "title": "Huffman Coding",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/huffman-encoding/0",
+    "file": "greedy/Problem_03.java"
+  },
+  {
+    "id": 222,
+    "title": "Water Connection Problem",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/water-connection-problem/0",
+    "file": "greedy/Problem_04.java"
+  },
+  {
+    "id": 223,
+    "title": "Fractional Knapsack Problem",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/fractional-knapsack/0",
+    "file": "greedy/Problem_05.java"
+  },
+  {
+    "id": 224,
+    "title": "Greedy Algorithm to find Minimum number of Coins",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/coin-piles/0",
+    "file": "greedy/Problem_06.java"
+  },
+  {
+    "id": 225,
+    "title": "Maximum trains for which stoppage can be provided",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/maximum-trains-stoppage-can-provided/",
+    "file": "greedy/Problem_07.java"
+  },
+  {
+    "id": 226,
+    "title": "Minimum Platforms Problem",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-platforms/0",
+    "file": "greedy/Problem_08.java"
+  },
+  {
+    "id": 227,
+    "title": "Buy Maximum Stocks if i stocks can be bought on i-th day",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/buy-maximum-stocks-stocks-can-bought-th-day/",
+    "file": "greedy/Problem_09.java"
+  },
+  {
+    "id": 228,
+    "title": "Find the minimum and maximum amount to buy all N candies",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/shop-in-candy-store/0",
+    "file": "greedy/Problem_10.java"
+  },
+  {
+    "id": 229,
+    "title": "Minimize Cash Flow among a given set of friends who have borrowed money from each other",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/minimize-cash-flow-among-given-set-friends-borrowed-money/",
+    "file": "greedy/Problem_11.java"
+  },
+  {
+    "id": 230,
+    "title": "Minimum Cost to cut a board into squares",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/minimum-cost-cut-board-squares/",
+    "file": "greedy/Problem_12.java"
+  },
+  {
+    "id": 231,
+    "title": "Check if it is possible to survive on Island",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/survival/",
+    "file": "greedy/Problem_13.java"
+  },
+  {
+    "id": 232,
+    "title": "Find maximum meetings in one room",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/find-maximum-meetings-in-one-room/",
+    "file": "greedy/Problem_14.java"
+  },
+  {
+    "id": 233,
+    "title": "Maximum product subset of an array",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/maximum-product-subset-array/",
+    "file": "greedy/Problem_15.java"
+  },
+  {
+    "id": 234,
+    "title": "Maximize array sum after K negations",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/maximize-sum-after-k-negations/0",
+    "file": "greedy/Problem_16.java"
+  },
+  {
+    "id": 235,
+    "title": "Maximize the sum of arr[i]*i",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/maximize-arrii-of-an-array/0",
+    "file": "greedy/Problem_17.java"
+  },
+  {
+    "id": 236,
+    "title": "Maximum sum of absolute difference of an array",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/maximum-sum-absolute-difference-array/",
+    "file": "greedy/Problem_18.java"
+  },
+  {
+    "id": 237,
+    "title": "Maximize sum of consecutive differences in a circular array",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/swap-and-maximize/0",
+    "file": "greedy/Problem_19.java"
+  },
+  {
+    "id": 238,
+    "title": "Minimum sum of absolute difference of pairs of two arrays",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/minimum-sum-absolute-difference-pairs-two-arrays/",
+    "file": "greedy/Problem_20.java"
+  },
+  {
+    "id": 239,
+    "title": "Program for Shortest Job First (or SJF) CPU Scheduling",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/program-for-shortest-job-first-or-sjf-cpu-scheduling-set-1-non-preemptive/",
+    "file": "greedy/Problem_21.java"
+  },
+  {
+    "id": 240,
+    "title": "Program for Least Recently Used (LRU) Page Replacement algorithm",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/page-faults-in-lru/0",
+    "file": "greedy/Problem_22.java"
+  },
+  {
+    "id": 241,
+    "title": "Smallest subset with sum greater than all other elements",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/smallest-subset-sum-greater-elements/",
+    "file": "greedy/Problem_23.java"
+  },
+  {
+    "id": 242,
+    "title": "Chocolate Distribution Problem",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/chocolate-distribution-problem/0",
+    "file": "greedy/Problem_24.java"
+  },
+  {
+    "id": 243,
+    "title": "DEFKIN -Defense of a Kingdom",
+    "topic": "Greedy",
+    "url": "https://www.spoj.com/problems/DEFKIN/",
+    "file": "greedy/Problem_25.java"
+  },
+  {
+    "id": 244,
+    "title": "DIEHARD -DIE HARD",
+    "topic": "Greedy",
+    "url": "https://www.spoj.com/problems/DIEHARD/",
+    "file": "greedy/Problem_26.java"
+  },
+  {
+    "id": 245,
+    "title": "GERGOVIA -Wine trading in Gergovia",
+    "topic": "Greedy",
+    "url": "https://www.spoj.com/problems/GERGOVIA/",
+    "file": "greedy/Problem_27.java"
+  },
+  {
+    "id": 246,
+    "title": "Picking Up Chicks",
+    "topic": "Greedy",
+    "url": "https://www.spoj.com/problems/GCJ101BB/",
+    "file": "greedy/Problem_28.java"
+  },
+  {
+    "id": 247,
+    "title": "CHOCOLA –Chocolate",
+    "topic": "Greedy",
+    "url": "https://www.spoj.com/problems/CHOCOLA/",
+    "file": "greedy/Problem_29.java"
+  },
+  {
+    "id": 248,
+    "title": "ARRANGE -Arranging Amplifiers",
+    "topic": "Greedy",
+    "url": "https://www.spoj.com/problems/ARRANGE/",
+    "file": "greedy/Problem_30.java"
+  },
+  {
+    "id": 249,
+    "title": "K Centers Problem",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/k-centers-problem-set-1-greedy-approximate-algorithm/",
+    "file": "greedy/Problem_31.java"
+  },
+  {
+    "id": 250,
+    "title": "Minimum Cost of ropes",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-cost-of-ropes/0",
+    "file": "greedy/Problem_32.java"
+  },
+  {
+    "id": 251,
+    "title": "Find smallest number with given number of digits and sum of digits",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/smallest-number5829/1",
+    "file": "greedy/Problem_33.java"
+  },
+  {
+    "id": 252,
+    "title": "Rearrange characters in a string such that no two adjacent are same",
+    "topic": "Greedy",
+    "url": "https://practice.geeksforgeeks.org/problems/rearrange-characters/0",
+    "file": "greedy/Problem_34.java"
+  },
+  {
+    "id": 253,
+    "title": "Find maximum sum possible equal sum of three stacks",
+    "topic": "Greedy",
+    "url": "https://www.geeksforgeeks.org/find-maximum-sum-possible-equal-sum-three-stacks/",
+    "file": "greedy/Problem_35.java"
+  },
+  {
+    "id": 254,
+    "title": "Rat in a maze Problem",
+    "topic": "BackTracking",
+    "url": "https://practice.geeksforgeeks.org/problems/rat-in-a-maze-problem/1",
+    "file": "backtracking/Rat_In_A_Maze.java"
+  },
+  {
+    "id": 255,
+    "title": "Printing all solutions in N-Queen Problem",
+    "topic": "BackTracking",
+    "url": "https://www.geeksforgeeks.org/printing-solutions-n-queen-problem/",
+    "file": "backtracking/N_Queen.java"
+  },
+  {
+    "id": 256,
+    "title": "Word Break Problem using Backtracking",
+    "topic": "BackTracking",
+    "url": "https://practice.geeksforgeeks.org/problems/word-break-part-2/0",
+    "file": "backtracking/Word_Break_PUB.java"
+  },
+  {
+    "id": 257,
+    "title": "Remove Invalid Parentheses",
+    "topic": "BackTracking",
+    "url": "https://leetcode.com/problems/remove-invalid-parentheses/",
+    "file": "backtracking/RemoveInvalidParenthesis.java"
+  },
+  {
+    "id": 258,
+    "title": "Sudoku Solver",
+    "topic": "BackTracking",
+    "url": "https://practice.geeksforgeeks.org/problems/solve-the-sudoku/0",
+    "file": "backtracking/Sudoku_Solver.java"
+  },
+  {
+    "id": 259,
+    "title": "m Coloring Problem",
+    "topic": "BackTracking",
+    "url": "https://practice.geeksforgeeks.org/problems/m-coloring-problem/0",
+    "file": "backtracking/MColoringProblem.java"
+  },
+  {
+    "id": 260,
+    "title": "Print all palindromic partitions of a string",
+    "topic": "BackTracking",
+    "url": "https://www.geeksforgeeks.org/given-a-string-print-all-possible-palindromic-partition/",
+    "file": "backtracking/Print_All_Palindrome_Partitions.java"
+  },
+  {
+    "id": 261,
+    "title": "Subset Sum Problem",
+    "topic": "BackTracking",
+    "url": "https://practice.geeksforgeeks.org/problems/subset-sum-problem2014/1",
+    "file": "backtracking/Subset_Sum.java"
+  },
+  {
+    "id": 262,
+    "title": "The Knight’s tour problem",
+    "topic": "BackTracking",
+    "url": "https://www.geeksforgeeks.org/the-knights-tour-problem-backtracking-1/",
+    "file": "backtracking/Knight_Tour.java"
+  },
+  {
+    "id": 263,
+    "title": "Tug of War",
+    "topic": "BackTracking",
+    "url": "https://www.geeksforgeeks.org/tug-of-war/",
+    "file": "backtracking/Tug_of_War.java"
+  },
+  {
+    "id": 264,
+    "title": "Find shortest safe route in a path with landmines",
+    "topic": "BackTracking",
+    "url": "https://www.geeksforgeeks.org/find-shortest-safe-route-in-a-path-with-landmines/",
+    "file": ""
+  },
+  {
+    "id": 265,
+    "title": "Combinational Sum",
+    "topic": "BackTracking",
+    "url": "https://practice.geeksforgeeks.org/problems/combination-sum/0",
+    "file": ""
+  },
+  {
+    "id": 266,
+    "title": "Find Maximum number possible by doing at-most K swaps",
+    "topic": "BackTracking",
+    "url": "https://practice.geeksforgeeks.org/problems/largest-number-in-k-swaps/0",
+    "file": "backtracking/Max_possible_no_by_doing_atmost_k_swaps.java"
+  },
+  {
+    "id": 267,
+    "title": "Print all permutations of a string",
+    "topic": "BackTracking",
+    "url": "https://practice.geeksforgeeks.org/problems/permutations-of-a-given-string/0",
+    "file": "backtracking/Print_All_Permutations.java"
+  },
+  {
+    "id": 268,
+    "title": "Find if there is a path of more than k length from a source",
+    "topic": "BackTracking",
+    "url": "https://www.geeksforgeeks.org/find-if-there-is-a-path-of-more-than-k-length-from-a-source/",
+    "file": "backtracking/Path_more_than_k.java"
+  },
+  {
+    "id": 269,
+    "title": "Longest Possible Route in a Matrix with Hurdles",
+    "topic": "BackTracking",
+    "url": "https://www.geeksforgeeks.org/longest-possible-route-in-a-matrix-with-hurdles/",
+    "file": "backtracking/Longest_Possible_Route_with_Hurdles_in_Matrix.java"
+  },
+  {
+    "id": 270,
+    "title": "Print all possible paths from top left to bottom right of a mXn matrix",
+    "topic": "BackTracking",
+    "url": "https://www.geeksforgeeks.org/print-all-possible-paths-from-top-left-to-bottom-right-of-a-mxn-matrix/",
+    "file": "backtracking/Print_All_paths_from_top_left_to_bottom_right_in_matrix.java"
+  },
+  {
+    "id": 271,
+    "title": "Partition of a set intoK subsets with equal sum",
+    "topic": "BackTracking",
+    "url": "https://practice.geeksforgeeks.org/problems/partition-array-to-k-subsets/1",
+    "file": ""
+  },
+  {
+    "id": 272,
+    "title": "Find the K-th Permutation Sequence of first N natural numbers",
+    "topic": "BackTracking",
+    "url": "https://www.geeksforgeeks.org/find-the-k-th-permutation-sequence-of-first-n-natural-numbers/",
+    "file": ""
+  },
+  {
+    "id": 273,
+    "title": "Implement Stack from Scratch",
+    "topic": "Stacks & Queues",
+    "url": "https://www.tutorialspoint.com/javaexamples/data_stack.htm",
+    "file": "stack_and_queue/P1_ii.java"
+  },
+  {
+    "id": 274,
+    "title": "Implement Queue from Scratch",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/queue-set-1introduction-and-array-implementation/",
+    "file": "stack_and_queue/P2_i.java"
+  },
+  {
+    "id": 275,
+    "title": "Implement 2 stack in an array",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/implement-two-stacks-in-an-array/1",
+    "file": "stack_and_queue/P3.java"
+  },
+  {
+    "id": 276,
+    "title": "find the middle element of a stack",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/design-a-stack-with-find-middle-operation/",
+    "file": "stack_and_queue/P4.java"
+  },
+  {
+    "id": 277,
+    "title": "Implement \"N\" stacks in an Array",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/efficiently-implement-k-stacks-single-array/",
+    "file": "stack_and_queue/P5.java"
+  },
+  {
+    "id": 278,
+    "title": "Check the expression has valid or Balanced parenthesis or not.",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/parenthesis-checker/0",
+    "file": "stack_and_queue/P6.java"
+  },
+  {
+    "id": 279,
+    "title": "Reverse a String using Stack",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/reverse-a-string-using-stack/1",
+    "file": "stack_and_queue/P7.java"
+  },
+  {
+    "id": 280,
+    "title": "Design a Stack that supports getMin() in O(1) time and O(1) extra space.",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/special-stack/1",
+    "file": "stack_and_queue/P8.java"
+  },
+  {
+    "id": 281,
+    "title": "Find the next Greater element",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/next-larger-element/0",
+    "file": "stack_and_queue/P9.java"
+  },
+  {
+    "id": 282,
+    "title": "The celebrity Problem",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/the-celebrity-problem/1",
+    "file": "stack_and_queue/P10.java"
+  },
+  {
+    "id": 283,
+    "title": "Arithmetic Expression evaluation",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/arithmetic-expression-evalution/",
+    "file": "stack_and_queue/P11.java"
+  },
+  {
+    "id": 284,
+    "title": "Evaluation of Postfix expression",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/evaluation-of-postfix-expression/0",
+    "file": "stack_and_queue/P12.java"
+  },
+  {
+    "id": 285,
+    "title": "Implement a method to insert an element at its bottom without using any other data structure.",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/program-to-insert-an-element-at-the-bottom-of-a-stack/",
+    "file": "stack_and_queue/P13.java"
+  },
+  {
+    "id": 286,
+    "title": "Reverse a stack using recursion",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/reverse-a-stack-using-recursion/",
+    "file": "stack_and_queue/P14.java"
+  },
+  {
+    "id": 287,
+    "title": "Sort a Stack using recursion",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/sort-a-stack/1",
+    "file": "stack_and_queue/P15.java"
+  },
+  {
+    "id": 288,
+    "title": "Merge Overlapping Intervals",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/overlapping-intervals/0",
+    "file": "stack_and_queue/P16.java"
+  },
+  {
+    "id": 289,
+    "title": "Largest rectangular Area in Histogram",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram/0",
+    "file": "stack_and_queue/P17.java"
+  },
+  {
+    "id": 290,
+    "title": "Length of the Longest Valid Substring",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/valid-substring0624/1",
+    "file": "stack_and_queue/P18.java"
+  },
+  {
+    "id": 291,
+    "title": "Expression contains redundant bracket or not",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/expression-contains-redundant-bracket-not/",
+    "file": "stack_and_queue/P19.java"
+  },
+  {
+    "id": 292,
+    "title": "Implement Stack using Queue",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/stack-using-two-queues/1",
+    "file": "stack_and_queue/P20.java"
+  },
+  {
+    "id": 293,
+    "title": "Implement Stack using Deque",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/implement-stack-queue-using-deque/",
+    "file": "stack_and_queue/P21.java"
+  },
+  {
+    "id": 294,
+    "title": "Stack Permutations (Check if an array is stack permutation of other)",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/stack-permutations-check-if-an-array-is-stack-permutation-of-other/",
+    "file": "stack_and_queue/P22.java"
+  },
+  {
+    "id": 295,
+    "title": "Implement Queue using Stack",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/queue-using-two-stacks/1",
+    "file": "stack_and_queue/P23.java"
+  },
+  {
+    "id": 296,
+    "title": "Implement \"n\" queue in an array",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/efficiently-implement-k-queues-single-array/",
+    "file": "stack_and_queue/p24.java"
+  },
+  {
+    "id": 297,
+    "title": "Implement a Circular queue",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/circular-queue-set-1-introduction-array-implementation/",
+    "file": "stack_and_queue/P25.java"
+  },
+  {
+    "id": 298,
+    "title": "LRU Cache Implementationa",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/lru-cache/1",
+    "file": "stack_and_queue/P26.java"
+  },
+  {
+    "id": 299,
+    "title": "Reverse a Queue using recursion",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/queue-reversal/1",
+    "file": "stack_and_queue/P27.java"
+  },
+  {
+    "id": 300,
+    "title": "Reverse the first “K” elements of a queue",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1",
+    "file": "stack_and_queue/P28.java"
+  },
+  {
+    "id": 301,
+    "title": "Interleave the first half of the queue with second half",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/interleave-first-half-queue-second-half/",
+    "file": "stack_and_queue/P29.java"
+  },
+  {
+    "id": 302,
+    "title": "Find the first circular tour that visits all Petrol Pumps",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/circular-tour/1",
+    "file": "stack_and_queue/P30.java"
+  },
+  {
+    "id": 303,
+    "title": "Minimum time required to rot all oranges",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/rotten-oranges/0",
+    "file": "stack_and_queue/P31.java"
+  },
+  {
+    "id": 304,
+    "title": "Distance of nearest cell having 1 in a binary matrix",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1/0",
+    "file": "stack_and_queue/P32.java"
+  },
+  {
+    "id": 305,
+    "title": "First negative integer in every window of size “k”",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k/0",
+    "file": "stack_and_queue/P33.java"
+  },
+  {
+    "id": 306,
+    "title": "Check if all levels of two trees are anagrams or not.",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/check-if-all-levels-of-two-trees-are-anagrams-or-not/",
+    "file": "stack_and_queue/P34.java"
+  },
+  {
+    "id": 307,
+    "title": "Sum of minimum and maximum elements of all subarrays of size “k”.",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/sum-minimum-maximum-elements-subarrays-size-k/",
+    "file": "stack_and_queue/P35.java"
+  },
+  {
+    "id": 308,
+    "title": "Minimum sum of squares of character counts in a given string after removing “k” characters.",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/game-with-string/0",
+    "file": "stack_and_queue/P36.java"
+  },
+  {
+    "id": 309,
+    "title": "Queue based approach or first non-repeating character in a stream.",
+    "topic": "Stacks & Queues",
+    "url": "https://practice.geeksforgeeks.org/problems/first-non-repeating-character-in-a-stream/0",
+    "file": "stack_and_queue/P37.java"
+  },
+  {
+    "id": 310,
+    "title": "Next Smaller Element",
+    "topic": "Stacks & Queues",
+    "url": "https://www.geeksforgeeks.org/next-smaller-element/",
+    "file": "stack_and_queue/P38.java"
+  },
+  {
+    "id": 311,
+    "title": "Implement a Maxheap/MinHeap using arrays and recursion.",
+    "topic": "Heap",
+    "url": "https://www.geeksforgeeks.org/building-heap-from-array/",
+    "file": "heap/Problem_01.java"
+  },
+  {
+    "id": 312,
+    "title": "Sort an Array using heap. (HeapSort)",
+    "topic": "Heap",
+    "url": "https://www.geeksforgeeks.org/heap-sort/",
+    "file": "heap/Problem_2.java"
+  },
+  {
+    "id": 313,
+    "title": "Maximum of all subarrays of size k.",
+    "topic": "Heap",
+    "url": "https://www.geeksforgeeks.org/sliding-window-maximum-maximum-of-all-subarrays-of-size-k/",
+    "file": "heap/Problem_03.java"
+  },
+  {
+    "id": 314,
+    "title": "“k” largest element in an array",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/k-largest-elements4206/1",
+    "file": "heap/Problem_4.java"
+  },
+  {
+    "id": 315,
+    "title": "Kth smallest and largest element in an unsorted array",
+    "topic": "Heap",
+    "url": "https://www.geeksforgeeks.org/kth-smallestlargest-element-unsorted-array/",
+    "file": "heap/Problem_5.java"
+  },
+  {
+    "id": 316,
+    "title": "Merge “K” sorted arrays. [ IMP ]",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/merge-k-sorted-arrays/1",
+    "file": "heap/Problem_06.java"
+  },
+  {
+    "id": 317,
+    "title": "Merge 2 Binary Max Heaps",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/merge-two-binary-max-heap/0",
+    "file": "heap/Problem_07.java"
+  },
+  {
+    "id": 318,
+    "title": "Kth largest sum continuous subarrays",
+    "topic": "Heap",
+    "url": "https://www.geeksforgeeks.org/k-th-largest-sum-contiguous-subarray/",
+    "file": "heap/Problem_08.java"
+  },
+  {
+    "id": 319,
+    "title": "Leetcode- reorganize strings",
+    "topic": "Heap",
+    "url": "https://leetcode.com/problems/reorganize-string/",
+    "file": "heap/Problem_09.java"
+  },
+  {
+    "id": 320,
+    "title": "Merge “K” Sorted Linked Lists [V.IMP]",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1",
+    "file": "heap/Problem_10.java"
+  },
+  {
+    "id": 321,
+    "title": "Smallest range in “K” Lists",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/find-smallest-range-containing-elements-from-k-lists/1",
+    "file": "heap/Problem_11.java"
+  },
+  {
+    "id": 322,
+    "title": "Median in a stream of Integers",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/find-median-in-a-stream/0",
+    "file": "heap/Problem_12.java"
+  },
+  {
+    "id": 323,
+    "title": "Check if a Binary Tree is Heap",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/is-binary-tree-heap/1",
+    "file": "heap/Problem_13.java"
+  },
+  {
+    "id": 324,
+    "title": "Connect “n” ropes with minimum cost",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-cost-of-ropes/0",
+    "file": "heap/Problem_14.java"
+  },
+  {
+    "id": 325,
+    "title": "Convert BST to Min Heap",
+    "topic": "Heap",
+    "url": "https://www.geeksforgeeks.org/convert-bst-min-heap/",
+    "file": "heap/Problem_15.java"
+  },
+  {
+    "id": 326,
+    "title": "Convert min heap to max heap",
+    "topic": "Heap",
+    "url": "https://www.geeksforgeeks.org/convert-min-heap-to-max-heap/",
+    "file": "heap/Problem_16.java"
+  },
+  {
+    "id": 327,
+    "title": "Rearrange characters in a string such that no two adjacent are same.",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/rearrange-characters/0",
+    "file": "heap/Problem_17.java"
+  },
+  {
+    "id": 328,
+    "title": "Minimum sum of two numbers formed from digits of an array",
+    "topic": "Heap",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-sum4058/1",
+    "file": "heap/Problem_18.java"
+  },
+  {
+    "id": 329,
+    "title": "Create a Graph, print it (implemented code)",
+    "topic": "Graph",
+    "url": "https://1drv.ms/t/s!AqTOHFO77CqEiRua06v1PATyiFg5",
+    "file": "graphs/Graph_Problem_01_i.java"
+  },
+  {
+    "id": 330,
+    "title": "Create a Graph (for practice)",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/print-adjacency-list-1587115620/1",
+    "file": "graphs/Graph_Problem_01_i.java"
+  },
+  {
+    "id": 331,
+    "title": "Implement BFS algorithm",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/bfs-traversal-of-graph/1",
+    "file": "graphs/Graph_Problem_02.java"
+  },
+  {
+    "id": 332,
+    "title": "Implement DFS Algo",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1",
+    "file": "graphs/Graph_Problem_03.java"
+  },
+  {
+    "id": 333,
+    "title": "Detect Cycle in Directed Graph using BFS/DFS Algo",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1",
+    "file": "graphs/Graph_Problem_04_1.java"
+  },
+  {
+    "id": 334,
+    "title": "Detect Cycle in UnDirected Graph using BFS/DFS Algo",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
+    "file": "graphs/Graph_Problem_05.java"
+  },
+  {
+    "id": 335,
+    "title": "Search in a Maze",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/rat-in-a-maze-problem/1",
+    "file": "graphs/Graph_Problem_06.java"
+  },
+  {
+    "id": 336,
+    "title": "Minimum Step by Knight",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/steps-by-knight/0",
+    "file": "graphs/Graph_Problem_07.java"
+  },
+  {
+    "id": 337,
+    "title": "flood fill algo",
+    "topic": "Graph",
+    "url": "https://leetcode.com/problems/flood-fill/",
+    "file": "graphs/Graph_Problem_08.java"
+  },
+  {
+    "id": 338,
+    "title": "Clone a graph",
+    "topic": "Graph",
+    "url": "https://leetcode.com/problems/clone-graph/",
+    "file": "graphs/Graph_Problem_09.java"
+  },
+  {
+    "id": 339,
+    "title": "Making wired Connections",
+    "topic": "Graph",
+    "url": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
+    "file": "graphs/Graph_Problem_10.java"
+  },
+  {
+    "id": 340,
+    "title": "word Ladder",
+    "topic": "Graph",
+    "url": "https://leetcode.com/problems/word-ladder/",
+    "file": "graphs/Graph_Problem_11.java"
+  },
+  {
+    "id": 341,
+    "title": "Dijkstra algo",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-greedy-algo-7/",
+    "file": "graphs/Graph_Problem_12.java"
+  },
+  {
+    "id": 342,
+    "title": "Implement Topological Sort",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/topological-sort/1",
+    "file": "graphs/Graph_Problem_13.java"
+  },
+  {
+    "id": 343,
+    "title": "Minimum time taken by each job to be completed given by a Directed Acyclic Graph",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/minimum-time-taken-by-each-job-to-be-completed-given-by-a-directed-acyclic-graph/",
+    "file": "graphs/Graph_Problem_14.java"
+  },
+  {
+    "id": 344,
+    "title": "Find whether it is possible to finish all tasks or not from given dependencies",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies/",
+    "file": "graphs/Graph_Problem_15.java"
+  },
+  {
+    "id": 345,
+    "title": "Find the no. of Islands",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/find-the-number-of-islands/1",
+    "file": "graphs/Graph_Problem_16.java"
+  },
+  {
+    "id": 346,
+    "title": "Given a sorted Dictionary of an Alien Language, find order of characters",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/alien-dictionary/1",
+    "file": "graphs/Graph_Problem_17.java"
+  },
+  {
+    "id": 347,
+    "title": "Implement Kruksal’sAlgorithm",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/kruskals-minimum-spanning-tree-algorithm-greedy-algo-2/",
+    "file": "graphs/Graph_Problem_18.java"
+  },
+  {
+    "id": 348,
+    "title": "Implement Prim’s Algorithm",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/prims-minimum-spanning-tree-mst-greedy-algo-5/",
+    "file": "graphs/Graph_Problem_19.java"
+  },
+  {
+    "id": 349,
+    "title": "Total no. of Spanning tree in a graph",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/total-number-spanning-trees-graph/",
+    "file": "graphs/Graph_Problem_20.java"
+  },
+  {
+    "id": 350,
+    "title": "Implement Bellman Ford Algorithm",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/negative-weight-cycle/0",
+    "file": "graphs/Graph_Problem_21.java"
+  },
+  {
+    "id": 351,
+    "title": "Implement Floyd warshallAlgorithm",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/implementing-floyd-warshall/0",
+    "file": "graphs/Graph_Problem_22.java"
+  },
+  {
+    "id": 352,
+    "title": "Travelling Salesman Problem",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/travelling-salesman-problem-set-1/",
+    "file": "graphs/Graph_Problem_23.java"
+  },
+  {
+    "id": 353,
+    "title": "Graph ColouringProblem",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/graph-coloring-applications/",
+    "file": "graphs/Graph_Problem_24.java"
+  },
+  {
+    "id": 354,
+    "title": "Snake and Ladders Problem",
+    "topic": "Graph",
+    "url": "https://leetcode.com/problems/snakes-and-ladders/",
+    "file": "graphs/Graph_Problem_25.java"
+  },
+  {
+    "id": 355,
+    "title": "Find bridge in a graph",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/bridge-in-a-graph/",
+    "file": "graphs/Graph_Problem_26.java"
+  },
+  {
+    "id": 356,
+    "title": "Count Strongly connected Components(Kosaraju Algo)",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1",
+    "file": "graphs/Graph_Problem_27.java"
+  },
+  {
+    "id": 357,
+    "title": "Check whether a graph is Bipartite or Not",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/bipartite-graph/",
+    "file": "graphs/Graph_Problem_28.java"
+  },
+  {
+    "id": 358,
+    "title": "Detect Negative cycle in a graph",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/detect-negative-cycle-graph-bellman-ford/",
+    "file": "graphs/Graph_Problem_29.java"
+  },
+  {
+    "id": 359,
+    "title": "Longest path in a Directed Acyclic Graph",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/find-longest-path-directed-acyclic-graph/",
+    "file": "graphs/Graph_Problem_30.java"
+  },
+  {
+    "id": 360,
+    "title": "Journey to the Moon",
+    "topic": "Graph",
+    "url": "https://www.hackerrank.com/challenges/journey-to-the-moon/problem",
+    "file": "graphs/Graph_Problem_31.java"
+  },
+  {
+    "id": 361,
+    "title": "Cheapest Flights Within K Stops",
+    "topic": "Graph",
+    "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/description/",
+    "file": "graphs/Graph_Problem_32.java"
+  },
+  {
+    "id": 362,
+    "title": "Oliver and the Game",
+    "topic": "Graph",
+    "url": "https://www.hackerearth.com/practice/algorithms/graphs/topological-sort/practice-problems/algorithm/oliver-and-the-game-3/",
+    "file": "graphs/Graph_Problem_33.java"
+  },
+  {
+    "id": 363,
+    "title": "Water Jug problem using BFS",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/water-jug-problem-using-bfs/",
+    "file": "graphs/Graph_Problem_34.java"
+  },
+  {
+    "id": 364,
+    "title": "Find if there is a path of more thank length from a source",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/find-if-there-is-a-path-of-more-than-k-length-from-a-source/",
+    "file": "graphs/Graph_Problem_35.java"
+  },
+  {
+    "id": 365,
+    "title": "M-ColouringProblem",
+    "topic": "Graph",
+    "url": "https://practice.geeksforgeeks.org/problems/m-coloring-problem/0",
+    "file": "graphs/Graph_Problem_36.java"
+  },
+  {
+    "id": 366,
+    "title": "Minimum edges to reverse o make path from source to destination",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/minimum-edges-reverse-make-path-source-destination/",
+    "file": "graphs/Graph_Problem_37.java"
+  },
+  {
+    "id": 367,
+    "title": "Paths to travel each nodes using each edge(Seven Bridges)",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/paths-travel-nodes-using-edgeseven-bridges-konigsberg/",
+    "file": "graphs/Graph_Problem_38.java"
+  },
+  {
+    "id": 368,
+    "title": "Vertex Cover Problem",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/vertex-cover-problem-set-1-introduction-approximate-algorithm-2/",
+    "file": "graphs/Graph_Problem_39.java"
+  },
+  {
+    "id": 369,
+    "title": "Chinese Postman or Route Inspection",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/chinese-postman-route-inspection-set-1-introduction/",
+    "file": "graphs/Graph_Problem_40.java"
+  },
+  {
+    "id": 370,
+    "title": "Number of Triangles in a Directed and Undirected Graph",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/number-of-triangles-in-directed-and-undirected-graphs/",
+    "file": "graphs/Graph_Problem_41.java"
+  },
+  {
+    "id": 371,
+    "title": "Minimise the cashflow among a given set of friends who have borrowed money from each other",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/minimize-cash-flow-among-given-set-friends-borrowed-money/",
+    "file": "graphs/Graph_Problem_42.java"
+  },
+  {
+    "id": 372,
+    "title": "Two Clique Problem",
+    "topic": "Graph",
+    "url": "https://www.geeksforgeeks.org/two-clique-problem-check-graph-can-divided-two-cliques/",
+    "file": "graphs/Graph_Problem_43.java"
+  },
+  {
+    "id": 373,
+    "title": "Construct a trie from scratch",
+    "topic": "Trie",
+    "url": "https://www.geeksforgeeks.org/trie-insert-and-search/",
+    "file": "trie/Trie_Problem_01.java"
+  },
+  {
+    "id": 374,
+    "title": "Find shortest unique prefix for every word in a given list",
+    "topic": "Trie",
+    "url": "https://www.geeksforgeeks.org/find-all-shortest-unique-prefixes-to-represent-each-word-in-a-given-list/",
+    "file": "trie/Trie_Problem_02.java"
+  },
+  {
+    "id": 375,
+    "title": "Word Break Problem | (Trie solution)",
+    "topic": "Trie",
+    "url": "https://www.geeksforgeeks.org/word-break-problem-trie-solution/",
+    "file": "trie/Trie_Problem_03.java"
+  },
+  {
+    "id": 376,
+    "title": "Given a sequence of words, print all anagrams together",
+    "topic": "Trie",
+    "url": "https://practice.geeksforgeeks.org/problems/k-anagrams-1/0",
+    "file": "trie/Trie_Problem_04.java"
+  },
+  {
+    "id": 377,
+    "title": "Implement a Phone Directory",
+    "topic": "Trie",
+    "url": "https://practice.geeksforgeeks.org/problems/phone-directory/0",
+    "file": "trie/Trie_Problem_05.java"
+  },
+  {
+    "id": 378,
+    "title": "Print unique rows in a given boolean matrix",
+    "topic": "Trie",
+    "url": "https://practice.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1",
+    "file": "trie/Trie_Problem_06.java"
+  },
+  {
+    "id": 379,
+    "title": "Coin ChangeProblem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/coin-change2448/1",
+    "file": "dp/DP_Problem_01.java"
+  },
+  {
+    "id": 380,
+    "title": "Knapsack Problem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/0-1-knapsack-problem/0",
+    "file": "dp/DP_Problem_02.java"
+  },
+  {
+    "id": 381,
+    "title": "Binomial CoefficientProblem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/ncr1019/1",
+    "file": "dp/DP_Problem_03.java"
+  },
+  {
+    "id": 382,
+    "title": "Permutation CoefficientProblem",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/permutation-coefficient/",
+    "file": "dp/DP_Problem_04.java"
+  },
+  {
+    "id": 383,
+    "title": "Program for nth Catalan Number",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/program-nth-catalan-number/",
+    "file": "dp/DP_Problem_05.java"
+  },
+  {
+    "id": 384,
+    "title": "Matrix Chain Multiplication",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/matrix-chain-multiplication-dp-8/",
+    "file": "dp/DP_Problem_06.java"
+  },
+  {
+    "id": 385,
+    "title": "Edit Distance",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/edit-distance3702/1",
+    "file": "dp/DP_Problem_07.java"
+  },
+  {
+    "id": 386,
+    "title": "Subset Sum Problem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/subset-sum-problem2014/1",
+    "file": "dp/DP_Problem_08.java"
+  },
+  {
+    "id": 387,
+    "title": "Friends Pairing Problem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/friends-pairing-problem5425/1",
+    "file": "dp/DP_Problem_09.java"
+  },
+  {
+    "id": 388,
+    "title": "Gold Mine Problem",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/gold-mine-problem/",
+    "file": "dp/DP_Problem_10.java"
+  },
+  {
+    "id": 389,
+    "title": "Assembly Line SchedulingProblem",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/assembly-line-scheduling-dp-34/",
+    "file": "dp/DP_Problem_11.java"
+  },
+  {
+    "id": 390,
+    "title": "Painting the Fenceproblem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/painting-the-fence3727/1",
+    "file": "dp/DP_Problem_12.java"
+  },
+  {
+    "id": 391,
+    "title": "Maximize The Cut Segments",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/cutted-segments/0",
+    "file": "dp/DP_Problem_13.java"
+  },
+  {
+    "id": 392,
+    "title": "Longest Common Subsequence",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-common-subsequence/0",
+    "file": "dp/DP_Problem_14.java"
+  },
+  {
+    "id": 393,
+    "title": "Longest Repeated Subsequence",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-repeating-subsequence/0",
+    "file": "dp/DP_Problem_15.java"
+  },
+  {
+    "id": 394,
+    "title": "Longest Increasing Subsequence",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-increasing-subsequence/0",
+    "file": "dp/DP_Problem_16.java"
+  },
+  {
+    "id": 395,
+    "title": "Space Optimized Solution of LCS",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/space-optimized-solution-lcs/",
+    "file": "dp/DP_Problem_17.java"
+  },
+  {
+    "id": 396,
+    "title": "LCS (Longest Common Subsequence) of three strings",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/lcs-of-three-strings/0",
+    "file": "dp/DP_Problem_18.java"
+  },
+  {
+    "id": 397,
+    "title": "Maximum Sum Increasing Subsequence",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/maximum-sum-increasing-subsequence4749/1",
+    "file": "dp/DP_Problem_19.java"
+  },
+  {
+    "id": 398,
+    "title": "Count all subsequences having product less than K",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/count-subsequences-product-less-k/",
+    "file": "dp/DP_Problem_20.java"
+  },
+  {
+    "id": 399,
+    "title": "Longest subsequence such that difference between adjacent is one",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-subsequence-such-that-difference-between-adjacents-is-one4724/1",
+    "file": "dp/DP_Problem_21.java"
+  },
+  {
+    "id": 400,
+    "title": "Maximum subsequence sum such that no three are consecutive",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/maximum-subsequence-sum-such-that-no-three-are-consecutive/",
+    "file": "dp/DP_Problem_22.java"
+  },
+  {
+    "id": 401,
+    "title": "Egg Dropping Problem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/egg-dropping-puzzle/0",
+    "file": "dp/DP_Problem_23.java"
+  },
+  {
+    "id": 402,
+    "title": "Maximum Length Chain of Pairs",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/max-length-chain/1",
+    "file": "dp/DP_Problem_24.java"
+  },
+  {
+    "id": 403,
+    "title": "Maximum size square sub-matrix with all 1s",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/largest-square-formed-in-a-matrix/0",
+    "file": "dp/DP_Problem_25.java"
+  },
+  {
+    "id": 404,
+    "title": "Maximum sum of pairs with specific difference",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/pairs-with-specific-difference/0",
+    "file": "dp/DP_Problem_26.java"
+  },
+  {
+    "id": 405,
+    "title": "Min Cost PathProblem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/path-in-matrix3805/1",
+    "file": "dp/DP_Problem_27.java"
+  },
+  {
+    "id": 406,
+    "title": "Maximum difference of zeros and ones in binary string",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/maximum-difference-of-zeros-and-ones-in-binary-string4111/1",
+    "file": "dp/DP_Problem_28.java"
+  },
+  {
+    "id": 407,
+    "title": "Minimum number of jumps to reach end",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-number-of-jumps/0",
+    "file": "dp/DP_Problem_29.java"
+  },
+  {
+    "id": 408,
+    "title": "Minimum cost to fill given weight in a bag",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-cost-to-fill-given-weight-in-a-bag1956/1",
+    "file": "dp/DP_Problem_30.java"
+  },
+  {
+    "id": 409,
+    "title": "Minimum removals from array to make max –min <= K",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/minimum-removals-array-make-max-min-k/",
+    "file": "dp/DP_Problem_31.java"
+  },
+  {
+    "id": 410,
+    "title": "Longest Common Substring",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-common-substring/0",
+    "file": "dp/DP_Problem_32.java"
+  },
+  {
+    "id": 411,
+    "title": "Count number of ways to reacha given score in a game",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/reach-a-given-score/0",
+    "file": "dp/DP_Problem_33.java"
+  },
+  {
+    "id": 412,
+    "title": "Count Balanced Binary Trees of Height h",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/bbt-counter/0",
+    "file": "dp/DP_Problem_34.java"
+  },
+  {
+    "id": 413,
+    "title": "LargestSum Contiguous Subarray [V>V>V>V IMP ]",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/kadanes-algorithm/0",
+    "file": "dp/DP_Problem_35.java"
+  },
+  {
+    "id": 414,
+    "title": "Smallest sum contiguous subarray",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/smallest-sum-contiguous-subarray/",
+    "file": "dp/DP_Problem_36.java"
+  },
+  {
+    "id": 415,
+    "title": "Unbounded Knapsack (Repetition of items allowed)",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1",
+    "file": "dp/DP_Problem_37.java"
+  },
+  {
+    "id": 416,
+    "title": "Word Break Problem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/word-break/0",
+    "file": "dp/DP_Problem_38.java"
+  },
+  {
+    "id": 417,
+    "title": "Largest Independent Set Problem",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/largest-independent-set-problem-dp-26/",
+    "file": "dp/DP_Problem_39.java"
+  },
+  {
+    "id": 418,
+    "title": "Partition problem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/subset-sum-problem2014/1",
+    "file": "dp/DP_Problem_40.java"
+  },
+  {
+    "id": 419,
+    "title": "Longest Palindromic Subsequence",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/longest-palindromic-subsequence-dp-12/",
+    "file": "dp/DP_Problem_41.java"
+  },
+  {
+    "id": 420,
+    "title": "Count All Palindromic Subsequence in a given String",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/count-palindromic-subsequences/1",
+    "file": "dp/DP_Problem_42.java"
+  },
+  {
+    "id": 421,
+    "title": "Longest Palindromic Substring",
+    "topic": "Dynamic Programming",
+    "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "file": "dp/DP_Problem_43.java"
+  },
+  {
+    "id": 422,
+    "title": "Longest alternating subsequence",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-alternating-subsequence/0",
+    "file": "dp/DP_Problem_44.java"
+  },
+  {
+    "id": 423,
+    "title": "Weighted Job Scheduling",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/weighted-job-scheduling/",
+    "file": "dp/DP_Problem_45.java"
+  },
+  {
+    "id": 424,
+    "title": "Coin game winner where every player has three choices",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/coin-game-winner-every-player-three-choices/",
+    "file": "dp/DP_Problem_46.java"
+  },
+  {
+    "id": 425,
+    "title": "Count Derangements (Permutation such that no element appears in its original position) [ IMPORTANT ]",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/count-derangements-permutation-such-that-no-element-appears-in-its-original-position/",
+    "file": "dp/DP_Problem_47.java"
+  },
+  {
+    "id": 426,
+    "title": "Maximum profit by buying and selling a share at most twice [ IMP ]",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/maximum-profit-by-buying-and-selling-a-share-at-most-twice/",
+    "file": "dp/DP_Problem_48.java"
+  },
+  {
+    "id": 427,
+    "title": "Optimal Strategy for a Game",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/optimal-strategy-for-a-game/0",
+    "file": "dp/DP_Problem_49.java"
+  },
+  {
+    "id": 428,
+    "title": "Optimal Binary Search Tree",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/optimal-binary-search-tree-dp-24/",
+    "file": "dp/DP_Problem_50.java"
+  },
+  {
+    "id": 429,
+    "title": "Palindrome PartitioningProblem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/palindromic-patitioning4845/1",
+    "file": "dp/DP_Problem_51.java"
+  },
+  {
+    "id": 430,
+    "title": "Word Wrap Problem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/word-wrap/0",
+    "file": "dp/DP_Problem_52.java"
+  },
+  {
+    "id": 431,
+    "title": "Mobile Numeric Keypad Problem [ IMP ]",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/mobile-numeric-keypad5456/1",
+    "file": "dp/DP_Problem_53.java"
+  },
+  {
+    "id": 432,
+    "title": "Boolean Parenthesization Problem",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/boolean-parenthesization/0",
+    "file": "dp/DP_Problem_54.java"
+  },
+  {
+    "id": 433,
+    "title": "Largest rectangular sub-matrix whose sum is 0",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/largest-rectangular-sub-matrix-whose-sum-0/",
+    "file": "dp/DP_Problem_55.java"
+  },
+  {
+    "id": 434,
+    "title": "Largest area rectangular sub-matrix with equal number of 1’s and 0’s [ IMP ]",
+    "topic": "Dynamic Programming",
+    "url": "https://www.geeksforgeeks.org/largest-area-rectangular-sub-matrix-equal-number-1s-0s/",
+    "file": "dp/DP_Problem_56.java"
+  },
+  {
+    "id": 435,
+    "title": "Maximum sum rectangle in a 2D matrix",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/maximum-sum-rectangle/0",
+    "file": "dp/DP_Problem_57.java"
+  },
+  {
+    "id": 436,
+    "title": "Maximum profit by buying and selling a share at most k times",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/maximum-profit4657/1",
+    "file": "dp/DP_Problem_58.java"
+  },
+  {
+    "id": 437,
+    "title": "Find if a string is interleaved of two other strings",
+    "topic": "Dynamic Programming",
+    "url": "https://practice.geeksforgeeks.org/problems/interleaved-strings/1",
+    "file": "dp/DP_Problem_59.java"
+  },
+  {
+    "id": 438,
+    "title": "Maximum Length of Pair Chain",
+    "topic": "Dynamic Programming",
+    "url": "https://leetcode.com/problems/maximum-length-of-pair-chain/",
+    "file": "dp/DP_Problem_60.java"
+  },
+  {
+    "id": 439,
+    "title": "Count set bits in an integer",
+    "topic": "Bit Manipulation",
+    "url": "https://practice.geeksforgeeks.org/problems/set-bits0143/1",
+    "file": "bitManipulation/BM_01.java"
+  },
+  {
+    "id": 440,
+    "title": "Find the two non-repeating elements in an array of repeating elements",
+    "topic": "Bit Manipulation",
+    "url": "https://practice.geeksforgeeks.org/problems/finding-the-numbers0215/1",
+    "file": "bitManipulation/BM_02.java"
+  },
+  {
+    "id": 441,
+    "title": "Count number of bits to be flipped to convert A to B",
+    "topic": "Bit Manipulation",
+    "url": "https://practice.geeksforgeeks.org/problems/bit-difference/0",
+    "file": "bitManipulation/BM_03.java"
+  },
+  {
+    "id": 442,
+    "title": "Count total set bits in all numbers from 1 to n",
+    "topic": "Bit Manipulation",
+    "url": "https://practice.geeksforgeeks.org/problems/count-total-set-bits/0",
+    "file": "bitManipulation/BM_04.java"
+  },
+  {
+    "id": 443,
+    "title": "Program to find whether a no is power of two",
+    "topic": "Bit Manipulation",
+    "url": "https://practice.geeksforgeeks.org/problems/power-of-2/0",
+    "file": "bitManipulation/BM_05.java"
+  },
+  {
+    "id": 444,
+    "title": "Find position of the only set bit",
+    "topic": "Bit Manipulation",
+    "url": "https://practice.geeksforgeeks.org/problems/find-position-of-set-bit3706/1",
+    "file": "bitManipulation/BM_06.java"
+  },
+  {
+    "id": 445,
+    "title": "Copy set bits in a range",
+    "topic": "Bit Manipulation",
+    "url": "https://www.geeksforgeeks.org/copy-set-bits-in-a-range/",
+    "file": "bitManipulation/BM_07.java"
+  },
+  {
+    "id": 446,
+    "title": "Divide two integers without using multiplication, division and mod operator",
+    "topic": "Bit Manipulation",
+    "url": "https://www.geeksforgeeks.org/divide-two-integers-without-using-multiplication-division-mod-operator/",
+    "file": "bitManipulation/BM_08.java"
+  },
+  {
+    "id": 447,
+    "title": "Calculate square of a number without using *, / and pow()",
+    "topic": "Bit Manipulation",
+    "url": "https://www.geeksforgeeks.org/calculate-square-of-a-number-without-using-and-pow/",
+    "file": "bitManipulation/BM_09.java"
+  },
+  {
+    "id": 448,
+    "title": "Power Set",
+    "topic": "Bit Manipulation",
+    "url": "https://practice.geeksforgeeks.org/problems/power-set4302/1",
+    "file": "bitManipulation/BM_10.java"
+  }
+]
